@@ -1,0 +1,31 @@
+List of manual checks before merging a PR:
+
+### Names
+
+- the directory structure should follow `packages/<NAME>/<NAME>.<VERSION>/
+- the package name should not contain an `ocaml` suffix or prefix
+
+### Description
+
+- the first line of `descr` should be a valid short description.
+- the `descr` file should not contain typos
+
+### URLs
+
+- the `url` file should contain a stable URL (ideally a tagged version, so no `git`, and no a `sha1` archives)
+- the `url` file should contain a (valid) checksum
+
+### OPAM files
+
+- The `opam` file should have a valid maintainer (ideally, the name of the creator of the PR, and not `contact@ocamlpro.com`)
+- The `opam` file should have a sensible `remove` field (if it is a library `ocamlfind remove <LIB>`). If the build system use `.install` files, that's not necessary.
+- The `opam` file should list `oasis` as a dependency
+
+### Travis runs
+
+- The Travis runs are expected to run for some time. If one of the run is successful AND very short (few seconds) that's usually means that the package has been skipped. Need to report on the PR if a package is skipped on all OCaml versions.
+- If you are the first one to check the test run, try to copy/paste an error with a possible explanation on how to fix it.
+
+### Interaction between mergers
+
+- If someone emits some doubts on a PR (by commenting, asking for clarification, etc), this someone should have the one clicking on the "merge" button.
