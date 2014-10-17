@@ -2,7 +2,7 @@ List of manual checks before merging a PR:
 
 ### Names
 
-- the directory structure should follow `packages/<NAME>/<NAME>.<VERSION>/
+- the directory structure should follow `packages/$NAME/$NAME.$VERSION/
 - the package name should not contain an `ocaml` suffix or prefix
 
 ### Description
@@ -18,7 +18,7 @@ List of manual checks before merging a PR:
 ### OPAM files
 
 - The `opam` file should have a valid maintainer (ideally, the name of the creator of the PR, and not `contact@ocamlpro.com`)
-- The `opam` file should have a sensible `remove` field (if it is a library `ocamlfind remove <LIB>`). If the build system use `.install` files, that's not necessary.
+- The `opam` file should have a sensible `remove` field (if it is a library `ocamlfind remove $LIB`). If the build system use `.install` files, that's not necessary.
 - The `opam` file should list `oasis` as a dependency
 
 ### Travis runs
