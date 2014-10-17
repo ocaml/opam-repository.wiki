@@ -2,7 +2,7 @@ List of manual checks before merging a PR:
 
 ### Names
 
-- the directory structure should follow `packages/$NAME/$NAME.$VERSION/
+- the directory structure should follow `packages/$NAME/$NAME.$VERSION/`
 - the package name should not contain an `ocaml` suffix or prefix
 
 ### Description
