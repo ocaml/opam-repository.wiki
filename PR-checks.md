@@ -24,7 +24,7 @@ List of manual checks before merging a PR:
 ### Travis runs
 
 - The Travis runs are expected to run for some time. If one of the run is successful AND very short (few seconds) that's usually means that the package has been skipped. Need to report on the PR if a package is skipped on all OCaml versions.
-- If you are the first one to check the test run, try to copy/paste an error with a possible explanation on how to fix it.
+- If you are the first one to check the test run and you see an error, try to copy/paste it back on the PR with a possible explanation on how to fix it.
 - Keep an eye out for OPAM 1.2-specific warnings, or OPAM 1.1 invalid fields (they are yellow in the output)
 - That's fine if the OSX runs didn't complete. But need to report the errors back on the PR to help.
 
