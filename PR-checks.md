@@ -31,4 +31,4 @@ List of manual checks before merging a PR:
 
 ### Interaction between mergers
 
-- If someone emits some doubts on a PR (by commenting, asking for clarification, etc), this someone should have the one clicking on the "merge" button.
+- If someone emits some doubts on a PR (by commenting, asking for clarification, etc), this someone should be the one clicking on the "merge" button.
