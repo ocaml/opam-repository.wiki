@@ -12,7 +12,7 @@ List of manual checks before merging a PR:
 
 ### URLs
 
-- the `url` file should contain a stable URL (ideally a tagged version, so no `git`, and no a `sha1` archives)
+- the `url` file should contain a stable URL (ideally a tagged version, so not `git`, and not `sha1` archives)
 - the `url` file should contain a (valid) checksum
 
 ### OPAM files
