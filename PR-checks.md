@@ -37,4 +37,4 @@ Generally, improving the general quality of the repository over time is also in 
 
 This means:
 - Improving the general tooling: CI scripts, `opam lint`, `camelus`, etc..
-- Improving the existing metadata: fixing `lint errors`, fixing incorrect constraints in bulk builds, etc..
+- Improving the existing metadata: fixing lint errors, fixing incorrect constraints in bulk builds, etc..
