@@ -31,3 +31,9 @@ List of manual checks before merging a PR:
 ### Interaction between mergers
 
 - If someone emits some doubts on a PR (by commenting, asking for clarification, etc), this someone should be the one clicking on the "merge" button.
+
+### Improving quality
+
+Generally, we want the repository to be in a better quality over time. This means
+- Improving the general tooling: CI scripts, `opam lint`, camelus`, etc..
+- Improving the existing metadata: fixing `lint errors`, fixing incorrect constraints in bulk builds, etc..
