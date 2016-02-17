@@ -33,6 +33,8 @@ List of manual checks before merging a PR:
 
 ### Improving quality
 
-Generally, we want the repository to be in a better quality over time. This means
+Generally, improving the general quality of the repository over time is also in scope of the maintainers work.
+
+This means:
 - Improving the general tooling: CI scripts, `opam lint`, `camelus`, etc..
 - Improving the existing metadata: fixing `lint errors`, fixing incorrect constraints in bulk builds, etc..
