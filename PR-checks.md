@@ -26,6 +26,7 @@ List of manual checks before merging a PR:
 - If you are the first one to check the test runs and you see an error, try to copy/paste it back on the PR with a possible explanation on how to fix it.
 - Keep an eye out for OPAM 1.2-specific warnings, or OPAM 1.1 invalid fields (they are yellow in the output)
 - Check that the right version of the package is installed (it's tedious to check that on every OCaml version, so just pick a run on recent version: 4.01 or 4.02)
+- Packages should generally either work on OS X or be marked as incompatible with `darwin`
 
 ### Interaction between mergers
 
