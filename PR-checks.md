@@ -8,7 +8,8 @@ List of manual checks before merging a PR:
 ### Description
 
 - the first line of `descr` should be a valid short description.
-- the `descr` file should not contain typos
+- the `descr` file should not contain typos.
+- check that the file isn't called `desc` by mistake.
 
 ### URLs
 
@@ -18,7 +19,7 @@ List of manual checks before merging a PR:
 ### OPAM files
 
 - The `opam` file should have a valid maintainer (ideally, the name of the creator of the PR, and not `contact@ocamlpro.com`)
-- The `opam` file should have a sensible `remove` field (if it is a library `ocamlfind remove $LIB`). If the build system use `.install` files, that's not necessary.
+- If it has an `install` field, the `opam` file should have a sensible `remove` field (if it is a library `ocamlfind remove $LIB`). If the build system uses `.install` files, that's not necessary.
 - Packagers should be encouraged to reduce the number and size of files in the `files/` subdirectory of a package if possible.
 - Packagers should be encouraged to make their package's constraints as wide as possible and reduce any redundancy. For example, if package A needs package B and B needs C but A does not directly depend on C, C should *not* be marked as a dependency of A.
 - Most packages don't use `ocamlfind` or `ocamlbuild` or `jbuilder` or `ppx_*` at run-time and these dependencies should be marked as `{build}` dependencies. Suggesting this is a good idea if there are other issues with the PR but the `build` annotation should not be used as a blocker to merging.
