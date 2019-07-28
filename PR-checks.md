@@ -33,7 +33,7 @@ List of manual checks before merging a PR:
 - Check that the right version of the package is installed (it's tedious to check that on every OCaml version, so just pick a run on recent version: 4.01 or 4.02)
 - Packages should generally either work on OS X or be marked as incompatible with `darwin`.
 
-### DataKit CI
+### DataKit CI
 
 - These run both opam1 and opam2 tests, so keep an eye out for divergent behaviour between the two runs.  opam2 might select different versions due to the builtin solver for example.
 - The reverse dependency tests check for any dependency breakages, so scan through those any other packages that might be affected.
