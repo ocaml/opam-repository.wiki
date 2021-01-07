@@ -49,10 +49,15 @@ List of manual checks before merging a PR:
   * If the revdeps check failed and the failures are not known, ask the maintainer if it is expected.
     * If it is expected: Open a separate PR to fix the constraint, merge it first and restart the revdeps check (click on the "rebuild" button for the Dockerfile generation in the revdeps section)
     * If it is not expected, label the PR `needs reporter action` and wait for a fix.
-  * Failures due to unavailable packages or transient failures on less used distributions (e.g. CentOS, OpenSUSE) can be ignored.
-  * If a package is only available on one distribution (e.g. debian sid), the rest of the jobs are going to fail. Those can be ignored. If it is a used package, check that it works with different compilers by hand.
-  * If a package is not compatible with one of the distributions tested in CI, the appropriate constraints should be added back to the opam file
-  * Failures on FreeBSD still appear with a green tick on the Travis line check (as it is marked as `Allowed Failures`). When possible go take a look on the Travis-CI page to see if it has failed or not.
+  * If a failure appears and is deemed unsolvable (unavailable system package, system library/system C compiler too old, ...) the distributions the package fails on should be added to the `x-ci-accept-failures` field. e.g.:
+    ```
+    x-ci-accept-failures: [
+      "oraclelinux-7"
+      "centos-8"
+    ]
+    ```
+    The platform name to put in the field is the same as the based dockerfile used (ocaml/opam).
+    If it is expected to stay the same, the field can be added back in the original opam file.
 
 ## Improving quality
 
