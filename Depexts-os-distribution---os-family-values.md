@@ -26,4 +26,4 @@ For linux distributions it is generally better to use the `os-family` value when
 
 For macOS it is better to use both `os = "macos" & os-distribution = "<distro>"` to avoid the very unlikely case where a linux distribution starts calling itself `homebrew` in the future.
 
-For BSDs it is better to just use `os-distribution` as the `os-family` value is not very helpful for depexts purpose.
+For BSDs it is better to just use `os` as the `os-family` value is not very helpful for depexts purpose.
