@@ -66,3 +66,9 @@ Generally, improving the general quality of the repository over time is also in 
 This means:
   * Improving the general tooling: CI scripts, opam lint, camelus, etc..
   * Improving the existing metadata: fixing lint errors, fixing incorrect constraints in bulk builds, etc..
+
+## Some common failures:
+
+ - `ocaml 5`: if packages fail due to missing `ocamlopt`, we need to make them conflict with `ocaml-option-bytecode-only`
+ - if `menhir` is used with `dune`, it will be called with the `--infer-write-query` flag, the necessary bound is at least `"menhir" {>= "20180528"}`
+ - packages may fail with bad checksum, please check if they are still in the cache `https://opam.ocaml.org/cache/md5/MD5SUM[:2]/MD5SUM` (similarly for sha256 or sha512), upload them on https://github.com/ocaml/opam-source-archives and update the url in the opam file
