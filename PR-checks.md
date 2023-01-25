@@ -72,3 +72,11 @@ This means:
  - `ocaml 5`: if packages fail due to missing `ocamlopt`, we need to make them conflict with `ocaml-option-bytecode-only`
  - if `menhir` is used with `dune`, it will be called with the `--infer-write-query` flag, the necessary bound is at least `"menhir" {>= "20180528"}`
  - packages may fail with bad checksum, please check if they are still in the cache `https://opam.ocaml.org/cache/md5/MD5SUM[:2]/MD5SUM` (similarly for sha256 or sha512), upload them on https://github.com/ocaml/opam-source-archives and update the url in the opam file
+ - packages may fail with
+   ```
+    # File "src/dune", line 7, characters 12-17:
+    # 7 |  (libraries bytes))
+    #                 ^^^^^
+    # Error: Library "bytes" not found.
+   ```
+   the solution is to update the dune dependency to look like `("dune" {>= "1.4.0"} | "dune" {< "1.4.0"} & "base-bytes")`
