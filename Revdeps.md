@@ -1,0 +1,1 @@
+To check what is tested by the revdeps, you can run `opam list --depends-on lablgl --recursive --all --depopts --all-versions`. We only test revdeps on the latest ocaml 4 and ocaml 5 compilers.
