@@ -1,1 +1,1 @@
-Welcome to the opam-repository wiki!
+Welcome to the opam-repository wiki! Please have a look at the various wiki pages in the drop down menu
