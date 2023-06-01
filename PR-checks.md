@@ -80,3 +80,4 @@ This means:
     # Error: Library "bytes" not found.
    ```
    the solution is to update the dune dependency to look like `("dune" {>= "1.4.0"} | "dune" {< "1.4.0"} & "base-bytes")` and the ocaml one to `("ocaml" {>= "4.08" & < "5.0"} | "ocaml" {>= "5.0"} & "base-bytes")`.
+- if the error is about the `Stream` module being undefined, most recent packages will continue working by adding a dependency on `"camlp-streams"`. Note that old packages may still not work and instead require the upper bound `"ocaml" {<= "5.0"}`
