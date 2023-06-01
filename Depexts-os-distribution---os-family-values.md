@@ -12,7 +12,8 @@ Debian       | debian          | debian
 Fedora       | fedora          | fedora
 CentOS       | centos          | rhel
 Oraclelinux  | ol              | fedora
-OpenSUSE     | opensuse-leap   | suse
+OpenSUSE(leap)     | opensuse-leap   | suse
+OpenSUSE(tumbleweed)     | opensuse-tumbleweed   | opensuse
 Gentoo       | gentoo          | gentoo
 Homebrew     | homebrew        | homebrew
 Macports     | macports        | macports
