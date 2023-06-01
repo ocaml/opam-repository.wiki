@@ -24,6 +24,7 @@ List of manual checks before merging a PR:
 ### Archives
   * Archives should always have a checksum (exceptions apply, e.g. `ocaml-variants`)
   * If an existing package changes their archive checksum, check that any of the meaningful content hasn't changed and post the diff, if any, in the PR for our own records.
+  * If there are extra sources pointing at github commits, their url must include `?full_index=1`. See [#23849](https://github.com/ocaml/opam-repository/pull/23849)
 
 ### Misc
   * Check that all the packages being added are in the following directory structure: `packages/$NAME/$NAME.$VERSION/`. If one isn't there, they won't show up in CI.
