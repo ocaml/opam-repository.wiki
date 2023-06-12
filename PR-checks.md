@@ -9,7 +9,7 @@ List of manual checks before merging a PR:
     * Check that the `dune` dependency does **not** have the `{build}` tag
 
 ### Dependency checks
-  * Check that the depopts field does not contain any constraints
+  * Check that the depopts field does **not** contain any constraints
   * Check that the version number does not have a `v` prefix (except for most of JaneStreet packages)
   * Check that dependency constraints to JaneStreet packages have the `v` prefix.
   * If a PR changes some of the constraints, if there is any doubt, wait for Camelus to say it does not make uninstallable any of its revdeps. If Camelus is down or slow:
