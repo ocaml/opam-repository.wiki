@@ -15,7 +15,7 @@ List of manual checks before merging a PR:
   * If a PR changes some of the constraints, if there is any doubt, wait for Camelus to say it does not make uninstallable any of its revdeps. If Camelus is down or slow:
     * Either wait for the CI to finish and see if on of the check successfully installed it
     * Or run Camelus manually
-  * Check that the known dependencies have an appropriate lower-bound constraint (for instance a package changed dramatically from one version to another and the package won't work with this version of the dependency). This is now checked by the CI `lower-bounds` tests: if the tests pass, the bounds are ok as they are.
+  * Check that the known dependencies have an appropriate lower-bound constraint (for instance a package changed dramatically from one version to another and the package won't work with this version of the dependency). This is now checked by the CI `lower-bounds` tests: if the tests pass, the bounds are ok as they are (even if some dependency does not have any).
   * Equality constraints:
     * Avoid equality constraints (e.g. `{= "0.9.0"}`) and when possible ask the users to change their constraints to to a lower-bound constraint (`>=`). Equality constraints are not user friendly as they won't allow people to install the packages with another one with different constraints in the same switch.
     * However, if the new packages being added should come together and have the same versions (e.g. `js_of_ocaml`, `js_of_ocaml-lwt`, ...), then encourage users to use the `{= version}` constraints in subpackages. Otherwise it is almost a guaranty for the previous releases to break at some point in the future and for users to be puzzled why packages that come together are out of sync.
