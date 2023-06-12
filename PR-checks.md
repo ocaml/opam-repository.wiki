@@ -35,7 +35,7 @@ List of manual checks before merging a PR:
 ## Minor checks
   * Add an explicit dependency towards `ocaml` if missing.
   * Check that the URLs are correct and do not contain things that might change (git branches are forbidden, exceptions apply)
-  * `remove` fields should be present since opam 2.0 (rare exceptions can apply if for example a file has to be modified upon uninstallation)
+  * `remove` fields should not be present since opam 2.0 (rare exceptions can apply if for example a file has to be modified upon uninstallation)
   * The `opam` file should have a valid maintainer (ideally, the name of the creator of the PR, and not `contact@ocamlpro.com`)
   * Packagers should be encouraged to reduce the number and size of files in the `files/` subdirectory of a package if possible.
 
