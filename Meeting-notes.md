@@ -4,6 +4,7 @@
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx)
 
+* None of the newcomers actually had triaging rights on the repository... wtf! (now fixed for haochenx)
 * General feedback from newcomer into opam-repository maintenance (haochenx):
   * It is unclear what to do as a new maintainer in the general sense, where to start
     * Actionable: Write a new maintainer's guide
