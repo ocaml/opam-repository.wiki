@@ -1,3 +1,29 @@
+*Next weekly meeting: 2023/08/16 14:00 BST*
+
+## 2023/08/09
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx)
+
+* General feedback from newcomer into opam-repository maintenance (haochenx):
+  * It is unclear what to do as a new maintainer in the general sense, where to start
+    * Actionable: Write a new maintainer's guide
+  * It would be nice to have feedback as new maintainer
+    * kit-ty-kate hasn't personally seen any of the new maintainers in the past month, apart from haochenx
+    * can definitely give feedback when i see an action that doesn't go in the right direction but weekly meeting is more suited for more general feedback and progress tracking
+  * Idea: show diff with previous version of the new package(s) using a Github Action
+  * It would be nice to have a status.ci.ocaml.org website
+    * Have a periodic health job on each server and disable that server if there is a problem
+    * Actionable: pass that request to the CI team
+
+## 2023/08/08
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri)
+
+* Forgot to take notes but it was a usual meeting just dealing with PRs together
+* Detected an issue with opam packages < 2.0.6 and https://github.com/ocurrent/opam-repo-ci/pull/210
+  * Fixed in https://github.com/ocaml/opam-repository/pull/24232
+  * Used a wrapper of [opam-ed](https://github.com/AltGr/opam-ed): https://github.com/kit-ty-kate/opam-repository-scripts/commit/a48038b92c5d71504e7740cb1fc8d375bf0118dc
+
 ## 2023/08/02
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate)
