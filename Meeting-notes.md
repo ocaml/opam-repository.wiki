@@ -6,7 +6,7 @@ Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://git
 
 * None of the newcomers actually had triaging rights on the repository... wtf! (now fixed for haochenx)
 * General feedback from newcomer into opam-repository maintenance (haochenx):
-  * It is unclear what to do as a new maintainer in the general sense, where to start
+  * It is unclear what to do as a new maintainer in the general sense in a lot of typical situations. For example the expectation communicated during the onboarding meeting was unclear about what to do in the situation when the newest PRs are already be triaged by someone else (especially what is expected for the new comers so our efforts may provide values for the reporters and other maintainers)
     * Actionable: Write a new maintainer's guide
   * It would be nice to have feedback as new maintainer
     * kit-ty-kate hasn't personally seen any of the new maintainers in the past month, apart from haochenx
