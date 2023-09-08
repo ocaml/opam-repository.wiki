@@ -7,7 +7,7 @@ Distribution | os-distribution | os-family
 -------------|-----------------|----------
 Archlinux    | arch            | arch
 Alpine       | alpine          | alpine
-Ubuntu       | ubuntu          | debian
+Ubuntu       | ubuntu          | ubuntu
 Debian       | debian          | debian
 Fedora       | fedora          | fedora
 CentOS       | centos          | rhel
