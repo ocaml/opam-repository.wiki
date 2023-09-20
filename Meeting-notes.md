@@ -1,5 +1,31 @@
 *Next weekly meeting: 2023/08/16 14:00 BST*
 
+## 2023/09/20
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx), [@raphael-proust](https://github.com/raphael-proust), [@rikusilvola](https://github.com/rikusilvola)
+
+* Added an agenda (https://github.com/ocaml/opam-repository/wiki/Meetings-agenda) for the meetings so tasks that we should do at the beginning of each meeting are written down and not forgotten
+
+## 2023/09/13
+
+Missing notes
+
+## 2023/09/06
+
+Missing notes
+
+## 2023/08/30
+
+Missing notes
+
+## 2023/08/23
+
+Missing notes
+
+## 2023/08/16
+
+Missing notes
+
 ## 2023/08/09
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx)
