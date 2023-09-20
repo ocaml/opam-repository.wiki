@@ -5,4 +5,5 @@ Typical tasks:
 * Are there any significant releases coming that we might want to have a special look for? (dune, JaneStreet packages, Tezos, …)
 * Progress on the documentation for maintainers
 * Progress on the documentation for publishers
+* Does anyone want to write the meeting notes this week?
 * ...
