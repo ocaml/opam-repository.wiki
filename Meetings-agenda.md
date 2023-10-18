@@ -10,4 +10,6 @@ Typical tasks:
   * e.g any upcoming big PRs (dune, JaneStreet packages, Tezos, …)?
 * Progress on the documentation for maintainers
 * Progress on the documentation for publishers
-* ...
+
+On quiet weeks:
+* revisit long standing issues and PRs, close them if deemed necessary.
