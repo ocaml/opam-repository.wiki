@@ -1,5 +1,12 @@
 *Next weekly meeting: 2023/08/16 14:00 BST*
 
+## 2023/10/18
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx), [@raphael-proust](https://github.com/raphael-proust), [@rikusilvola](https://github.com/rikusilvola), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
+
+* Discussed `@kit-ty-kate`'s draft of triaging guidelines. They are now [on the wiki](https://github.com/ocaml/opam-repository/wiki/Onboarding-documentation).
+* We need an "inbox" channel on public platforms for people to ask questions and to notify us about upcoming releases.
+
 ## 2023/09/20
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx), [@raphael-proust](https://github.com/raphael-proust), [@rikusilvola](https://github.com/rikusilvola)
