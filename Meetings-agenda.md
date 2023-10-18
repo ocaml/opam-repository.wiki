@@ -3,7 +3,7 @@
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
-  * If so make sure they are noted in ocaml/infrastructure and in the README (such as for a change in the tested platforms)
+  * If so make sure they are noted in [ocaml/infrastructure](https://github.com/ocaml/infrastructure) and in the [README](https://github.com/ocaml/opam-repository/blob/master/README.md) (such as for a change in the tested platforms)
 * Are there big issues to discuss first?
 * Are there any significant releases coming that we might want to have a special look for? (dune, JaneStreet packages, Tezos, …)
 * Progress on the documentation for maintainers
