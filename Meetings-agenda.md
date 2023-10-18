@@ -1,5 +1,6 @@
 * Always start the meeting asking how’s everyone doing and if they have any issues
-* Add any major changes (CI, new maintainers, …) to https://github.com/ocaml/opam-repository/wiki/Meeting-notes
+* Does anyone want to write the [meeting notes](https://github.com/ocaml/opam-repository/wiki/Meeting-notes) this week?
+* Add any major changes (CI, new maintainers, …) to the [meeting notes](https://github.com/ocaml/opam-repository/wiki/Meeting-notes)
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
@@ -9,5 +10,4 @@ Typical tasks:
   * e.g any upcoming big PRs (dune, JaneStreet packages, Tezos, …)?
 * Progress on the documentation for maintainers
 * Progress on the documentation for publishers
-* Does anyone want to write the meeting notes this week?
 * ...
