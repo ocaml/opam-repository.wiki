@@ -1,3 +1,6 @@
+* Always start the meeting asking how’s everyone doing and if they have any issues
+* Add any major changes (CI, new maintainers, …) to https://github.com/ocaml/opam-repository/wiki/Meeting-notes
+
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
   * If so make sure they are noted in ocaml/infrastructure and in the README (such as for a change in the tested platforms)
