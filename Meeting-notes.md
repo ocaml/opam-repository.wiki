@@ -1,10 +1,20 @@
-*Next weekly meeting: 2023/08/16 14:00 BST*
+*Next weekly meeting: 2023/11/01 14:00 BST*
+
+## 2023/10/25
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri)
+
+* Discussed [@kit-ty-kate](https://github.com/kit-ty-kate)'s draft documentation for the PR review guidelines.
+  * Some of the checks could be automated if a diff between the previous version of a package and the new one was shown for every PRs
+    * Created https://github.com/kit-ty-kate/opam-diff
+* Discussed [#24652](https://github.com/ocaml/opam-repository/pull/24652)
+  * The purpose of the conf-python-3 (version 9.0.0) is not fulfill as the original author thought that `conf-python-3.9.0.0` meant the `conf-python` at the version `3.9.0.0` However the package is currently not used in this way. There should be a separate `conf-python-3-9` if absolutely necessary. But mostly to fix this issue properly, opam needs to improve its support of depexts, in particular being able to have version requirements of depexts. See https://github.com/ocaml/opam/issues/2168
 
 ## 2023/10/18
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx), [@raphael-proust](https://github.com/raphael-proust), [@rikusilvola](https://github.com/rikusilvola), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
 
-* Discussed `@kit-ty-kate`'s draft of triaging guidelines. They are now [on the wiki](https://github.com/ocaml/opam-repository/wiki/Onboarding-documentation).
+* Discussed [@kit-ty-kate](https://github.com/kit-ty-kate)'s draft of triaging guidelines. They are now [on the wiki](https://github.com/ocaml/opam-repository/wiki/Onboarding-documentation).
 * We need an "inbox" channel on public platforms for people to ask questions and to notify us about upcoming releases.
 
 ## 2023/09/20
