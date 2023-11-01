@@ -1,4 +1,8 @@
-*Next weekly meeting: 2023/11/01 14:00 BST*
+*Next weekly meeting: 2023/11/08 14:00 BST*
+
+## 2023/11/01
+
+Meeting cancelled
 
 ## 2023/10/25
 
