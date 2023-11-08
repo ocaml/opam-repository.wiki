@@ -1,5 +1,11 @@
 *Next weekly meeting: 2023/11/08 14:00 BST*
 
+## 2023/11/08
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
+
+- We discussed PR https://github.com/ocaml/opam-repository/pull/24642 and what to do with archives that have disappeared. However the packages of this MR cannot be built on the current CI because of dated packaging. We replaced this PR by one that marks packages as unavailable.
+
 ## 2023/11/01
 
 Meeting cancelled
