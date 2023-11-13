@@ -5,3 +5,4 @@
     e.g. https://github.com/ocaml/opam-repository/pull/24243#issuecomment-1671908948 
 * Q: How to find lost archives of packages?
   * A: https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam
+  * A: https://gitlab.ocamlpro.com/OCamlPro/opam-repository/-/tree/cached/cache
