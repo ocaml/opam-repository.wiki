@@ -1,5 +1,13 @@
 *Next weekly meeting: 2023/11/08 14:00 BST*
 
+## 2023/11/15
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
+
+- Issue triage.
+- There are linking issues appearing only in revdeps because in linux the linking is too permissive: it doesn't check that all symbols are defined. E.g., https://github.com/ocaml/opam-repository/pull/24745#issuecomment-1809744599 . No action required, but maintainers need to be aware.
+- Discussed removal of `base-unix` which seem to have no purpose. No action decided yet. We will revisit the question later.
+
 ## 2023/11/08
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
