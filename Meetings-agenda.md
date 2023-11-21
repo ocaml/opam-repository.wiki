@@ -2,6 +2,9 @@
 * Does anyone want to write the [meeting notes](https://github.com/ocaml/opam-repository/wiki/Meeting-notes) this week?
 * Add any major changes (CI, new maintainers, …) to the [meeting notes](https://github.com/ocaml/opam-repository/wiki/Meeting-notes)
 
+For the upcoming meeting:
+* add an upper bound on ocaml 5.0 (or even 4.08) or on all result < 1.5 packages: https://github.com/ocaml/opam-repository/issues/24263
+
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
   * If so make sure they are noted in [ocaml/infrastructure](https://github.com/ocaml/infrastructure) and in the [README](https://github.com/ocaml/opam-repository/blob/master/README.md) (such as for a change in the tested platforms)
