@@ -4,6 +4,7 @@
 
 For the upcoming meeting:
 * add an upper bound on ocaml 5.0 (or even 4.08) or on all result < 1.5 packages: https://github.com/ocaml/opam-repository/issues/24263
+* discuss https://github.com/ocaml/opam-repository/pull/24815
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
