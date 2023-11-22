@@ -1,4 +1,20 @@
-*Next weekly meeting: 2023/11/08 14:00 BST*
+*Next weekly meeting: 2023/11/29 14:00 BST*
+
+## 2023/11/22
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@arbipher](https://github.com/arbipher), [@mseri](https://github.com/mseri)
+
+- https://github.com/ocaml/opam-repository/pull/24772
+  - Q: Unknown error `# Error: I don't know about package highlexer (passed through --only-packages)`
+  - A: Turns out the problem was that the package was trying to be built without any archives (missing `url` section)
+  - TODO: Add a lint check to opam-repo-ci or opam lint
+- https://github.com/ocaml/opam-repository/pull/24815
+  - Discussed what to do with the broken solo5 packages
+  - The breakage only happens with a certain version of gcc so the most sensible thing to do is to use `x-ci-accept-failures`
+- https://github.com/ocaml/opam-repository/issues/24263
+  - Agreed on modifying the result < 1.5 packages so that they become incompatible with OCaml >= 4.08
+- https://github.com/ocaml/opam-repository/pull/24689
+  - zarith is a dependency but it seems unused. Instead a vendored version is used
 
 ## 2023/11/15
 
