@@ -15,6 +15,7 @@ Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@arbipher](https://git
   - Agreed on modifying the result < 1.5 packages so that they become incompatible with OCaml >= 4.08
 - https://github.com/ocaml/opam-repository/pull/24689
   - zarith is a dependency but it seems unused. Instead a vendored version is used
+- Some small progress on the documentation writing
 
 ## 2023/11/15
 
