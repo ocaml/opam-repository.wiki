@@ -1,4 +1,13 @@
-*Next weekly meeting: 2023/11/29 14:00 BST*
+*Next weekly meeting: 2023/12/06 14:00 Europe/London time*
+
+## 2023/11/29
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@haochenx](https://github.com/haochenx), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
+
+- Discussed the idea of a set-date open meeting for opam-repository to try and get people interested in contributing
+- [#24841](https://github.com/ocaml/opam-repository/pull/24841): the patch itself is fine but it looks like a bug in ocamlfind (reported upstream in [ocaml/ocamlfind#70](https://github.com/ocaml/ocamlfind/issues/70))
+- opam 2.2.0~alpha brings `opam admin add-constraint --packages=<PACKAGES>` which only updates the listed packages. It was used for [#24868](https://github.com/ocaml/opam-repository/pull/24868)
+- Discussed [ocaml/dune#9272](https://github.com/ocaml/dune/issues/9272): the issue only appears when a package or dependency uses `dune-site` and promotion at the same time so it’s a bit too specific to do anything in opam-repository as it would mean people who are not in this case would be forced to downgrade dune-site or break their local project.
 
 ## 2023/11/22
 
