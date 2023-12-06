@@ -1,4 +1,14 @@
-*Next weekly meeting: 2023/12/06 14:00 Europe/London time*
+*Next weekly meeting: 2023/12/13 14:00 Europe/London time*
+
+## 2023/12/06
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
+
+- OCaml 5.1.1 is planned for tomorrow, and the few packages that are not compatible with it should be merged first (batteries, js_of_ocaml and melange)
+- What kind of timeframe should the Christmas break for opam-repository maintainers meeting be? Added to the agenda for the next meeting.
+- Uploaded some missing soupault archives on https://github.com/ocaml/opam-source-archives/commit/3ed41e137a5cdb943c1b99d163e8b7cb1a42004d
+  - TODO: do the PR on opam-repository to change the urls
+- Looked at the failures in https://github.com/ocaml/opam-repository/pull/24897 which seems to be a sandbox issue on macOS where python is trying to cache compiled python files somewhere where it doesn’t have the right to write files to.
 
 ## 2023/11/29
 
