@@ -1,4 +1,13 @@
-*Next weekly meeting: 2023/12/13 14:00 Europe/London time*
+*Next weekly meeting: 2024/1/10 14:00 Europe/London time*
+
+## 2023/12/13
+
+* Discussed a bit the history of OCaml CI
+* Planning chrismas break: we will restart meeting from Jan 10, we may plan a meeting next week to discuss https://github.com/ocaml/opam-repository/issues/23789 with some of the interested people
+* We updated https://github.com/ocaml/opam-repository/pull/24828 and will check again
+* We discussed and updated https://github.com/ocaml/opam-repository/pull/24884 and sent a correction to mybuild https://github.com/ocaml/opam-repository/pull/24937
+* We looked at https://github.com/ocaml/opam-repository/pull/24924 and @haochenx is preparing a PR
+* We added a question to https://github.com/ocaml/opam-repository/pull/24897
 
 ## 2023/12/06
 
