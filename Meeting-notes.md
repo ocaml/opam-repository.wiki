@@ -1,6 +1,6 @@
 *Next weekly meeting: 2024/01/17 14:00 Europe/London time*
 
-## 2024/01/17
+## 2024/01/10
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
 
