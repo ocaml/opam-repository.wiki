@@ -1,4 +1,13 @@
-*Next weekly meeting: 2024/1/10 14:00 Europe/London time*
+*Next weekly meeting: 2024/01/17 14:00 Europe/London time*
+
+## 2024/01/17
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@mseri](https://github.com/mseri), [@arbipher](https://github.com/arbipher)
+
+* We would like to take action on the opam-repository scallability discussion and have [invited people interested in the topic for a video chat](https://github.com/ocaml/opam-repository/issues/23789#issuecomment-1884938936)
+* Discussed a bit about why OPAMCRITERIA* are changed in opam-repo-ci: it is needed for checking the lower-bounds constraints and is a remanent of the code otherwise
+* Discussed a bit of the reason why dune isn’t installed by default in the ocaml/opam images: dune is not a mendatory dependency, many packages do not depend on it at all and we want to check that the list of dependencies each packages lists is accurate and does not use dune without requiring it
+* Cleaned-up all the ready for merge PRs
 
 ## 2023/12/13
 
