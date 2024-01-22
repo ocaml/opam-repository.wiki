@@ -1,4 +1,8 @@
-*Next weekly meeting: 2024/01/17 14:00 Europe/London time*
+*Next weekly meeting: 2024/01/24 14:00 Europe/London time*
+
+## 2024-01-17
+
+*Notes to be written down later. Note taker got sick*
 
 ## 2024/01/10
 
