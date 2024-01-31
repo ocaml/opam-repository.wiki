@@ -4,14 +4,7 @@
 
 For the next meeting:
 
-* What to do with `afl-persistant` that is now broken on mac
-```
-+ /Users/mac1000/.opam/opam-init/hooks/sandbox.sh "build" "dune" "build" "-p" "afl-persistent" "-j" "11" (CWD=/Users/mac1000/.opam/4.14.1/.opam-switch/build/afl-persistent.1.4)
-Processing  4/10: [afl-persistent: ./config.sh]
-+ /Users/mac1000/.opam/opam-init/hooks/sandbox.sh "build" "./config.sh" (CWD=/Users/mac1000/.opam/4.14.1/.opam-switch/build/afl-persistent.1.4)
-- ./config.sh: line 17: cannot create temp file for here document: Operation not permitted
-[ERROR] The compilation of afl-persistent.1.4 failed at "./config.sh".
-```
+* ...
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
