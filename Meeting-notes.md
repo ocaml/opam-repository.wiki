@@ -1,5 +1,11 @@
 *Next weekly meeting: 2024/01/24 14:00 Europe/London time*
 
+## 2024-01-31
+
+* Discussed afl-persistent issues on macos. Pinged developer. Made a PR to opam-repo to add a patch.
+* Discussed lru-cache/lru_cache name collision. Ran local tests. Opened issue on opam-repo-CI. https://github.com/ocurrent/opam-repo-ci/issues/264
+* Discussed next-week's meeting to prepare discussions.
+
 ## 2024-01-17
 
 *Notes to be written down later. Note taker got sick*
