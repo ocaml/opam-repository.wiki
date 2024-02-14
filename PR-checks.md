@@ -15,6 +15,7 @@
 - archives should always have a checksum (exceptions apply, e.g. `ocaml-variants`)
 - avoid equality constraints (e.g. `{= "0.9.0"}`) and when possible ask the users to change their constraints to to a lower-bound constraint (`>=`). Equality constraints are not user friendly as they won't allow people to install the packages with another one with different constraints in the same switch.
     - however, if the new packages being added should come together, have the same versions and come from the same repository (e.g. `js_of_ocaml`, `js_of_ocaml-lwt`, ...), then encourage users to use the `{= version}` constraints in subpackages if the author expects to do release in a grouped manner. Otherwise it is almost a guaranty for the previous releases to break at some point in the future and for users to be puzzled why packages that come together are out of sync.
+    - some packages also get a pass for this (e.g. `learn-ocaml`) mostly because they are not used as libraries and the maintainers made a case for it to stay this way in the past
 - if there are extra sources pointing at github commits, their url must include `?full_index=1`. See https://github.com/ocaml/opam-repository/pull/23849
 - make sure `opam-version: "2.0"` as unsupported versions will make opam fail (https://github.com/ocaml/opam/issues/5631). Hopefully that won’t be the case whenever the repository migrate to opam 3.0 syntax
 - make sure shell scripts use `set -e` or `sh -e`, even when called using `sh -c`
