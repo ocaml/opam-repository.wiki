@@ -1,10 +1,29 @@
-*Next weekly meeting: 2024/01/24 14:00 Europe/London time*
+*Next weekly meeting: 2024/02/21 14:00 Europe/London time*
+
+## 2024-02-14
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@arbipher](https://github.com/arbipher)
+
+No active maintainers with commit rights was present so instead Kate tried to teach how to review PRs.
+In doing that:
+* the [main wiki page](https://github.com/ocaml/opam-repository/wiki) was updated
+* the [review guideline page](https://github.com/ocaml/opam-repository/wiki/PR-checks) was updated to the new documentation (there are still some TODO but it's good enough and is up-to-date)
+  * notes about constraint equality and `dune subst` was added
+* a note about how to create code suggestions (github feature) was added to the [onboarding documentation](https://github.com/ocaml/opam-repository/wiki/Onboarding-documentation)
+
+## 2024-02-07
+
+Meeting notes of the first public meeting on the future of opam-repository: TBD
 
 ## 2024-01-31
 
 * Discussed afl-persistent issues on macos. Pinged developer. Made a PR to opam-repo to add a patch.
 * Discussed lru-cache/lru_cache name collision. Ran local tests. Opened issue on opam-repo-CI. https://github.com/ocurrent/opam-repo-ci/issues/264
 * Discussed next-week's meeting to prepare discussions.
+
+## 2024-01-24
+
+[Meeting notes of the first public meeting on the future of opam-repository](https://github.com/ocaml/opam-repository/issues/23789#issuecomment-1909693700)
 
 ## 2024-01-17
 
