@@ -1,79 +1,61 @@
-List of manual checks before merging a PR:
+# Opam-repo reviews guideline
 
-## Mandatory checks
+## For any additions:
+- make sure the opam-repo-ci linter succeeds (exceptions apply but there shouldn't be any "errors")
+- if the package uses dune:
+    - Check that they use the standard way of calling dune. The `dune build`, `dune runtest` and `dune exec` command must have `-p %{name}%` or `--profile release` (**check in the Makefile if `make` is used**)
+- depopts should not contain any constraints (see note in https://opam.ocaml.org/doc/Manual.html#opamfield-depopts). Exceptions apply (e.g. see opam-file-format)
+- make sure the version number doesn’t start with `v` (except for janestreet packages, and packages that have already been published in opam-repo long ago and made the mistake)
+    - make sure janestreet packages that use this convention (not all do), do have the `v` prefix
+- check that the known dependencies have an appropriate lower-bound constraint (for instance a package changed dramatically from one version to another and the package won't work with this version of the dependency). This is now checked by the CI `lower-bounds` tests, however it is to be noted that this test is an approximation and might not be 100% accurate
+- check that `{build}` dependencies are used properly (e.g. `ppx` packages should not have this tag)
+    - TODO (explain how the `build` tag interact with opam)
+- check that `{post}` dependencies are used properly
+    - see https://github.com/ocaml/opam/issues/5010
+- archives should always have a checksum (exceptions apply, e.g. `ocaml-variants`)
+- avoid equality constraints (e.g. `{= "0.9.0"}`) and when possible ask the users to change their constraints to to a lower-bound constraint (`>=`). Equality constraints are not user friendly as they won't allow people to install the packages with another one with different constraints in the same switch.
+    - however, if the new packages being added should come together, have the same versions and come from the same repository (e.g. `js_of_ocaml`, `js_of_ocaml-lwt`, ...), then encourage users to use the `{= version}` constraints in subpackages if the author expects to do release in a grouped manner. Otherwise it is almost a guaranty for the previous releases to break at some point in the future and for users to be puzzled why packages that come together are out of sync.
+- if there are extra sources pointing at github commits, their url must include `?full_index=1`. See https://github.com/ocaml/opam-repository/pull/23849
+- make sure `opam-version: "2.0"` as unsupported versions will make opam fail (https://github.com/ocaml/opam/issues/5631). Hopefully that won’t be the case whenever the repository migrate to opam 3.0 syntax
+- make sure shell scripts use `set -e` or `sh -e`, even when called using `sh -c`
+- add an explicit dependency towards `ocaml` if missing. This makes it easier to constrain against new versions of the compiler later.
+- check that the URLs are correct and do not contain things that might change (git branches are forbidden, exceptions apply)
+- `remove` fields should not be present since opam 2.0 (rare exceptions can apply if for example a file has to be modified upon uninstallation)
+- the `opam` file should have a valid maintainer so that we can ping or send an email to them if needed
+- packagers should be encouraged to reduce the number and size of files in the `files/` subdirectory of a package if possible
 
-### Dune checks
-  * If one the packages being added depends on dune:
-    * Check that the version constraint is correct according to their dune-project in the source repository.
-    * Check that they use the standard way of calling dune. The `dune build`, `dune runtest` and `dune exec` command **must** have `-p %{name}%` or `--profile release` (**check in the Makefile if `make` is used**)
-    * Check that the `dune` dependency does **not** have the `{build}` tag
+## For new releases of already available packages:
+- check that the project is actually the same and someone is not trying to take over. If they are, make sure this is official and the previous maintainer agreed in writing publicly available.
 
-### Dependency checks
-  * Check that the depopts field does **not** contain any constraints
-  * Check that the version number does not have a `v` prefix (except for most of JaneStreet packages)
-  * Check that dependency constraints to JaneStreet packages have the `v` prefix.
-  * If a PR changes some of the constraints, if there is any doubt, wait for Camelus to say it does not make uninstallable any of its revdeps. If Camelus is down or slow:
-    * Either wait for the CI to finish and see if on of the check successfully installed it
-    * Or run Camelus manually
-  * Check that the known dependencies have an appropriate lower-bound constraint (for instance a package changed dramatically from one version to another and the package won't work with this version of the dependency). This is now checked by the CI `lower-bounds` tests: if the tests pass, the bounds are ok as they are (even if some dependency does not have any).
-  * Equality constraints:
-    * Avoid equality constraints (e.g. `{= "0.9.0"}`) and when possible ask the users to change their constraints to to a lower-bound constraint (`>=`). Equality constraints are not user friendly as they won't allow people to install the packages with another one with different constraints in the same switch.
-    * However, if the new packages being added should come together and have the same versions (e.g. `js_of_ocaml`, `js_of_ocaml-lwt`, ...), then encourage users to use the `{= version}` constraints in subpackages. Otherwise it is almost a guaranty for the previous releases to break at some point in the future and for users to be puzzled why packages that come together are out of sync.
-  * Check that `{build}` dependencies are used properly (e.g. `ppx` packages should not have this tag)
+## For new packages that weren't in the repository before:
+- check the name isn't too close to an existing one and that both can be distinguished 
+- check that the value added by the package is sufficient 
+- package names should not contain an `ocaml` suffix or prefix (exceptions can apply if the `ocaml` prefix is relevant)
 
-### Archives
-  * Archives should always have a checksum (exceptions apply, e.g. `ocaml-variants`)
-  * If an existing package changes their archive checksum, check that any of the meaningful content hasn't changed and post the diff, if any, in the PR for our own records.
-  * If there are extra sources pointing at github commits, their url must include `?full_index=1`. See [#23849](https://github.com/ocaml/opam-repository/pull/23849)
+## For modifications:
+- same as the "for any additions" section, except the linter doesn’t have to succeed (though it should still be free of "errors", vs. "warnings")
+- extra care should be taken to make sure packages don’t get broken, on all supported platforms
+- If an existing package changes their archive checksum, check that any of the meaningful content hasn't changed and post the diff, if any, in the PR for our own records
+    - check if they are still in the cache `https://opam.ocaml.org/cache/md5/MD5SUM[:2]/MD5SUM` (similarly for sha256 or sha512), upload them on https://github.com/ocaml/opam-source-archives and update the url in the opam file. There is currently a bug in the base images that makes the cache not that useful (https://github.com/ocurrent/docker-base-images/issues/249) but it could work
+    - however if the archive is available elsewhere, upload it to https://github.com/ocaml/opam-source-archives and change `url.src` instead of the checksum to avoid existing users having to reinstall the package and packages that rely on it
+    - You can check the Software Heritage archives if you can’t find the archive elsewhere and download it from there: https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam
 
-### Misc
-  * Check that all the packages being added are in the following directory structure: `packages/$NAME/$NAME.$VERSION/`. If one isn't there, they won't show up in CI.
-  * The package name should not contain an `ocaml` suffix or prefix (only applies for new packages). Exceptions can apply if the `ocaml` prefix is relevant.
-  * Check that packages are in the opam 2.0 format and that no `descr` or `url` files are added. Everything should be in the `opam` file.
-  * If `sh` is invoked with `-c` to evaluate a command expression, make sure the `-ex` options are also present.
+## Note for maintainers:
+- if one of these checks could be done using one of the CI system, it might be worth requesting the feature in either opam-repo-ci or opam lint
 
-## Minor checks
-  * Add an explicit dependency towards `ocaml` if missing.
-  * Check that the URLs are correct and do not contain things that might change (git branches are forbidden, exceptions apply)
-  * `remove` fields should not be present since opam 2.0 (rare exceptions can apply if for example a file has to be modified upon uninstallation)
-  * The `opam` file should have a valid maintainer (ideally, the name of the creator of the PR, and not `contact@ocamlpro.com`)
-  * Packagers should be encouraged to reduce the number and size of files in the `files/` subdirectory of a package if possible.
-
-## How to request a change
-  * If the source branch is open to maintainers' change and if the fix is straight forward:
-    * Use the edit option on Github and ask the user to return the fix upstream so that the same fix won't have to be dealt with again in the next release.
-  * Otherwise, ask the user to make the necessary change and mark the PR with either the `question` or `needs reporter action` label
-  * If possible, **do not** use Github's suggestions, as people don't return the fix upstream with this and it takes too much time to wait for a change.
-
-## CI
-  * If you are the first one to check the test runs and you see an error, try to copy/paste it back on the PR with a possible explanation on how to fix it.
-  * If the revdeps check failed and the failures are not known, ask the maintainer if it is expected.
-    * If it is expected: Open a separate PR to fix the constraint, merge it first and restart the revdeps check (click on the "rebuild" button for the Dockerfile generation in the revdeps section)
-    * If it is not expected, label the PR `needs reporter action` and wait for a fix.
-  * If a failure appears and is deemed unsolvable (unavailable system package, system library/system C compiler too old, ...) the distributions the package fails on should be added to the `x-ci-accept-failures` field. e.g.:
-    ```
-    x-ci-accept-failures: [
-      "oraclelinux-7"
-      "centos-8"
-    ]
-    ```
-    The platform name to put in the field is the same as the based dockerfile used (ocaml/opam).
-    If it is expected to stay the same, the field can be added back in the original opam file.
-
-## Improving quality
-
-Generally, improving the general quality of the repository over time is also in scope of the maintainers work.
-
-This means:
-  * Improving the general tooling: CI scripts, opam lint, camelus, etc..
-  * Improving the existing metadata: fixing lint errors, fixing incorrect constraints in bulk builds, etc..
+## General steps:
+- when doing a change in a PR, ask the maintainer to return it in the opam file upstream and make sure the change has been upstreamed so that you don’t have to do the change everytime they do a release
+- if you are the first one to check the test runs and you see an error, try to copy/paste it back on the PR with a possible explanation on how to fix it
+- If the revdeps check failed and the failures are not known, ask the maintainer if it is expected
+    - If it is expected: Open a separate PR to fix the constraint, merge it first and restart the revdeps check (click on the "rebuild" button for the Dockerfile generation in the revdeps section)
+    - If it is not expected, label the PR `needs reporter action` and wait for a fix.
+- If a failure appears and is deemed unsolvable (unavailable system package, system library/system C compiler too old, ...) the distributions the package fails on should be added to the `x-ci-accept-failures` field. e.g.: `x-ci-accept-failures: ["centos-8"]`
+    - The platform name to put in the field is the same as the based dockerfile used (ocaml/opam).
 
 ## Some common failures:
-
- - `ocaml 5`: if packages fail due to missing `ocamlopt`, we need to make them conflict with `ocaml-option-bytecode-only`
- - if `menhir` is used with `dune`, it will be called with the `--infer-write-query` flag, the necessary bound is at least `"menhir" {>= "20180528"}`
- - packages may fail with bad checksum, please check if they are still in the cache `https://opam.ocaml.org/cache/md5/MD5SUM[:2]/MD5SUM` (similarly for sha256 or sha512), upload them on https://github.com/ocaml/opam-source-archives and update the url in the opam file
- - packages may fail with
+- if a package fails due to missing `ocamlopt`, we need to make them conflict with `ocaml-option-bytecode-only`
+- if `menhir` is used with `dune`, it will be called with the `--infer-write-query` flag, the necessary bound is at least `"menhir" {>= "20180528"}`
+- packages may fail with
    ```
     # File "src/dune", line 7, characters 12-17:
     # 7 |  (libraries bytes))
@@ -82,3 +64,4 @@ This means:
    ```
    the solution is to update the dune dependency to look like `("dune" {>= "1.4.0"} | "dune" {< "1.4.0"} & "base-bytes")` and the ocaml one to `("ocaml" {>= "4.08" & < "5.0"} | "ocaml" {>= "5.0"} & "base-bytes")`.
 - if the error is about the `Stream` module being undefined, most recent packages will continue working by adding a dependency on `"camlp-streams"`. Note that old packages may still not work and instead require the upper bound `"ocaml" {<= "5.0"}`
+- opam-repo-ci might tell you that `dune subst` shouldn't be used without `{dev}`. The reason why can be read about in [ocaml/dune#3647](https://github.com/ocaml/dune/pull/3647)
