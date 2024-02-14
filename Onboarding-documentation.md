@@ -26,6 +26,8 @@
 
 * when reviewing a PR, if you’re not sure of something it’s usually best to ask on the group chat instead of on the PR instead if it’s a question for maintainers (easier for other new maintainers to also get that information and talk, also github notifications suck there are just too many of them)
 
+* Anyone can make "suggestions" to any PRs by going to the "Files" tab in the PR, clicking on the `+` at the line you want to do the suggestion at, and clicking on "Add a suggestion" button right after the preview tab. Then click on "add a single comment", or if you want to make several suggestions, click on "start a review", add more suggestions then click on "review changes" at the top right of the page and click "submit review" to make all the suggestions you just made appear at once.
+
 #### For current maintainers:
 * do frequent calls for maintainers, e.g. every months if needed or every 6 months if there are already enough people (people will leave over time so it's best to do calls and training in advance)
 * when someone is interested, have a meeting with them to show this here document and to assess trust
