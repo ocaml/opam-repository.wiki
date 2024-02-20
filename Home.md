@@ -4,7 +4,7 @@
 
 * [Frequently Asked Questions](https://github.com/ocaml/opam-repository/wiki/FAQ)
 * [Informations about the infrastructure](https://github.com/ocaml/opam-repository/wiki/Infrastructure-info)
-
+* [Governance / List of maintainers / People to contact](https://github.com/ocaml/opam-repository/wiki/Governance)
 
 ### Misc
 
