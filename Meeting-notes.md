@@ -13,7 +13,7 @@ In doing that:
 
 ## 2024-02-07
 
-Meeting notes of the first public meeting on the future of opam-repository: TBD
+[Meeting notes of the second public meeting on the future of opam-repository](https://github.com/ocaml/opam-repository/issues/23789#issuecomment-1954826471)
 
 ## 2024-01-31
 
