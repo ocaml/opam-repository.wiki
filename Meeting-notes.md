@@ -1,5 +1,9 @@
 *Next weekly meeting: 2024/02/21 14:00 Europe/London time*
 
+## 2024-02-21
+
+[Meeting notes of the third public meeting on the future of opam-repository](https://github.com/ocaml/opam-repository/issues/23789#issuecomment-1961757335)
+
 ## 2024-02-14
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@arbipher](https://github.com/arbipher)
