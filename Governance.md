@@ -9,6 +9,8 @@ the CI results, or something else.
 - [@haochenx](https://github.com/haochenx) (in training)
 - [@arbipher](https://github.com/arbipher) (in training)
 
+To contact the maintainers in a more synchronous way you can join the [#opam-repository channel on the OCaml Discord](https://discord.gg/vDH7bMjjYW)
+
 # Full list of all maintainers
 
 - everyone listed above
