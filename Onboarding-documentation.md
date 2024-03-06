@@ -1,4 +1,4 @@
-#### For new maintainers:
+## For new maintainers:
 * triaging rights give you access to labelling issues, add new labels, close issues or PRs, assign issues/PRs (on top of being able to comment on prs and issues that everyone has)
 
 * this will give you the occasion to try and review PRs, learn the ropes while doing that and label PRs that you think are ready to go as `consider for merge` so that maintainers with merge rights can do their job faster
@@ -28,7 +28,7 @@
 
 * Anyone can make "suggestions" to any PRs by going to the "Files changed" tab in the PR, clicking on the `+` at the line you want to do the suggestion at, and clicking on "Add a suggestion" button right after the preview tab. Then click on "add a single comment", or if you want to make several suggestions, click on "start a review", add more suggestions then click on "review changes" at the top right of the page and click "submit review" to make all the suggestions you just made appear at once.
 
-#### For current maintainers:
+## For current maintainers:
 * do frequent calls for maintainers, e.g. every months if needed or every 6 months if there are already enough people (people will leave over time so it's best to do calls and training in advance)
 * when someone is interested, have a meeting with them to show this here document and to assess trust
 * if trust can be given, give them triaging rights on github (opam-repo --> settings --> collaborator --> add people)
