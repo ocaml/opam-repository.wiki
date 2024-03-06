@@ -2,6 +2,12 @@
 
 ## 2024-02-28
 
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust)
+
+Work on draft of archival-repository proposal
+
+## 2024-02-28
+
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri)
 
 Triage and merging of PRs.
