@@ -1,6 +1,6 @@
 *Next weekly meeting: 2024/02/21 14:00 Europe/London time*
 
-## 2024-02-28
+## 2024-03-06
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust)
 
