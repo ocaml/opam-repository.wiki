@@ -5,6 +5,7 @@
 * [Frequently Asked Questions](https://github.com/ocaml/opam-repository/wiki/FAQ)
 * [Informations about the infrastructure](https://github.com/ocaml/opam-repository/wiki/Infrastructure-info)
 * [Governance / Points of contact](https://github.com/ocaml/opam-repository/wiki/Governance)
+* [How to deal with CI](https://github.com/ocaml/opam-repository/wiki/How-to-deal-with-CI)
 
 ### Misc
 
