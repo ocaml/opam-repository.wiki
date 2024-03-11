@@ -6,6 +6,10 @@ Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https
 
 Work on draft of archival-repository proposal
 
+## 2024-03-04
+
+[Meeting notes of the fourth public meeting on the future of opam-repository](https://github.com/ocaml/opam-repository/issues/23789#issuecomment-1986224369)
+
 ## 2024-02-28
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri)
