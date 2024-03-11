@@ -1,4 +1,4 @@
-*Next weekly meeting: 2024/02/21 14:00 Europe/London time*
+*Next weekly meeting: 2024/03/13 14:00 Europe/London time*
 
 ## 2024-03-06
 
