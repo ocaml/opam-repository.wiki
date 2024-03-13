@@ -1,4 +1,11 @@
-*Next weekly meeting: 2024/03/13 14:00 Europe/London time*
+*Next weekly meeting: 2024/03/20 14:00 Europe/London time*
+
+## 2024-03-13
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust)
+
+- Reviewed Kate's draft documenting the current policies of opam-repository. The draft should be published tomorrow alongside a PR rewriting `CONTRIBUTING.md`
+- Merged https://github.com/ocaml/opam-repository/pull/25474
 
 ## 2024-03-06
 
