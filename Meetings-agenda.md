@@ -4,6 +4,7 @@
 
 For the next meeting:
 
+* Take a decision for https://github.com/ocaml/opam-repository/pull/24677
 * ...
 
 Typical tasks:
