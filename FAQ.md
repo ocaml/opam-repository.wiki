@@ -1,8 +1,20 @@
-* **Q**: how do i test lower-bounds locally?
-  * **A**: https://github.com/ocaml/opam-repository/pull/24159#issuecomment-1652121791
-* **Q**: a package (subtilly) breaks in version < N and version N is being released, what should i do?
-  * **A**: create a new draft PR to restrict the previous version and merge it after version N is merged.
-    e.g. https://github.com/ocaml/opam-repository/pull/24243#issuecomment-1671908948 
-* **Q**: How to find lost archives of packages?
-  * **A**: https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam
-  * **A**: https://gitlab.ocamlpro.com/OCamlPro/opam-repository/-/tree/cached/cache
+## How do i test lower-bounds locally?
+
+[#24159 (comment)](https://github.com/ocaml/opam-repository/pull/24159#issuecomment-1652121791)
+
+## A package (subtly) breaks in version < N and version N is being released, what should i do?
+
+Create a new draft PR to restrict the previous version and merge it after version N is merged. e.g. [#24243 (comment)](https://github.com/ocaml/opam-repository/pull/24243#issuecomment-1671908948)
+
+## How to find lost archives of packages?
+
+Archives of packages can be found from their checksum in alternative repository endpoints such as:
+  * https://gitlab.ocamlpro.com/OCamlPro/opam-repository/-/tree/cached
+  * https://opam.robur.coop
+  * https://opam.ocaml.org
+
+Simply go to these url at the path: `/cache/<name of checksum algorithm>/<first two characters of the hash>/<hash>`.
+For example, `dune.1.0.0`'s archive has the following checksum: `md5=7435bc09a3967bf6da01e6cb7d37ccc3` so the archive is available at the following url:
+- `https://opam.ocaml.org/cache/md5/74/7435bc09a3967bf6da01e6cb7d37ccc3`
+
+If none of the known repositories have the archive you are looking for, the last resort could be [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam). However note that the checksum will not be the same as with the original archive and thus should not be trusted at face value.
