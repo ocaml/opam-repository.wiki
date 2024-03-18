@@ -41,7 +41,7 @@ The current policies are the following:
 #### Reasoning:
 
 * Packages providing very little utility (e.g. one module with just one function defined as a one liner) do not seem justified to go in opam-repository and take one of the available names and space in the git repository that every user has to download
-* opam-repository is a currated package repository, we hope to provide useful packages for the large majority of OCaml users
+* opam-repository is a curated package repository, we hope to provide useful packages for the large majority of OCaml users
 
 ## 4. Namesquatting practices and misleading names are forbidden
 
@@ -59,7 +59,7 @@ The current policies are the following:
 
 #### Exceptions:
 
-* Strict equality constraints with packages that live in the same source repository (`{= version}`) are accepted if the maintainer in planning to publish all the packages in that repository at once everytime there is some change. While this leads to a number of packages that are the same as their previous versions, this simplifies releases for maintainers that are in those cases, and makes the link simpler between the tag in their source repository and the version number in opam-repository.
+* Strict equality constraints with packages that live in the same source repository (`{= version}`) are accepted (and even encouraged) if the maintainer in planning to publish all the packages in that repository at once everytime there is some change. While this leads to a number of packages that are the same as their previous versions, this simplifies releases for maintainers that are in those cases, and makes the link simpler between the tag in their source repository and the version number in opam-repository.
 * Early `<` constraints are allowed if it is known for sure that the package will not be compatible with said upcoming version or to prevent likely runtime failures with a next major version for example.
 * Case by case basis
 
@@ -88,7 +88,7 @@ The current policies are the following:
 #### Exceptions:
 
 * Packages relating to the OCaml compiler
-* Packages for whom `ocaml` is a part of the name and not a simple suffix (e.g. ocamlfind, ocamlgraph, ocamldap, …)
+* Packages for whom `ocaml` is historically a part of the name and not a simple suffix (e.g. ocamlfind, ocamlgraph, ocamldap, …)
 * Packages whose name without the prefix/suffix would evoke something else that might also be an opam package or lack context (e.g. ocaml-lsp-server, ocaml-manual, …)
 * Case by case basis
 
