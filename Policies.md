@@ -1,7 +1,5 @@
 ***Disclaimer**: The policies are currently being discussed for change in [#23789](https://github.com/ocaml/opam-repository/issues/23789) ([linked Discuss post](https://discuss.ocaml.org/t/discussions-on-the-future-of-the-opam-repository/13898/)), please feel free to participate to this discussion.*
 
-***Disclaimer**: This page is currently in a draft state. Please do not take it at face-value for now.*
-
 The current policies are the following:
 
 ## 1. Removal of packages should be avoided
@@ -55,7 +53,7 @@ The current policies are the following:
 * If a package has a compatible interface as another and users mixup their name often, it can become a security risk.
 * Developers spending time on a software, to find a package with the same name exists in opam-repository already and was added with malicious intents by another person, would be extremely frustrating for the developer and confusing for users if the project had been publicly announced prior.
 
-## 5. Strict dependency constraints should be avoided (=, >, <= or early <)
+## 5. Strict dependency constraints should be avoided (=, > or preventive upper bounds)
 
 #### Exceptions:
 
