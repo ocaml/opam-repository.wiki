@@ -30,3 +30,5 @@ For macOS it is better to use both `os = "macos" & os-distribution = "<distro>"`
 For BSDs it is better to just use `os` as the `os-family` value is not very helpful for depexts purpose.
 
 Package names to populate depexts can be looked up in various websites, like https://pkgs.org/ and https://repology.org/projects/
+
+**Windows is a bit more complicated**, see https://github.com/ocaml/opam-repository/pull/25484#issuecomment-1999943746
