@@ -19,6 +19,7 @@
 - check that the URLs are correct and do not contain things that might change later.
 - `remove` fields should not be present since opam 2.0 (rare exceptions can apply if for example a file has to be modified upon uninstallation)
 - the `opam` file should have a valid maintainer so that we can ping or send an email to them if needed
+- if the package being added is a pre-release, make sure it has `flags: avoid-version` together with `available: opam-version >= "2.1"` (for the latter point, except for the compiler packages that have support for opam 2.0 using `"ocaml-beta" {opam-version < "2.1.0"}`)
 
 ## For new releases of already available packages:
 - check that the project is actually the same and someone is not trying to take over. If they are, make sure this is official and the previous maintainer agreed in writing publicly available.
