@@ -25,5 +25,6 @@ To contact the maintainers in a more synchronous way you can join the [#opam-rep
 - [@smorimoto](https://github.com/smorimoto)
 - [@dbuenzli](https://github.com/dbuenzli) (triage)
 - [@axrwl](https://github.com/axrwl) (triage)
+- [@octachron](https://github.com/Octachron)
 - The opam developement team (for safe-keeping)
 - [@kit-ty-kate](https://github.com/kit-ty-kate) (retiring maintainer)
