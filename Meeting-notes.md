@@ -1,5 +1,14 @@
 *Next weekly meeting: 2024/03/20 14:00 Europe/London time*
 
+## 2024-05-15
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@mseri](https://github.com/mseri), [@shonfeder](https://github.com/shonfeder), [@dra27](https://github.com/dra27)
+
+- presentation+Q&A for https://github.com/ocaml/opam-repository/pull/25861 by @dra27
+    - ACTION: reserve some new prefix for package name (as for `conf-`): `system-`, `host-arch-`, `target-arch-`, `arch-`
+- induction of @shonfeder
+
+
 ## 2024-03-13
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust)
