@@ -1,4 +1,7 @@
-*Next weekly meeting: 2024/03/20 14:00 Europe/London time*
+*Next weekly meeting: 2024/05/22 14:00 Europe/London time*  
+- new prefixes: make final decision about new reserved prefixes
+- merge 25861
+- possibly change meeting time?
 
 ## 2024-05-15
 
