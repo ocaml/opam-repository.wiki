@@ -7,6 +7,7 @@ Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https
 - presentation+Q&A for https://github.com/ocaml/opam-repository/pull/25861 by @dra27
     - ACTION: reserve some new prefix for package name (as for `conf-`): `system-`, `host-arch-`, `target-arch-`, `arch-`
 - induction of @shonfeder
+- discussed alt-ergo fixes (https://github.com/ocaml/opam-repository/pull/25878)
 
 
 ## 2024-03-13
