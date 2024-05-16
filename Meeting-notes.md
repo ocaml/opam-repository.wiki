@@ -2,6 +2,7 @@
 - new prefixes: make final decision about new reserved prefixes
 - merge 25861
 - possibly change meeting time?
+- archiving of packages
 
 ## 2024-05-15
 
