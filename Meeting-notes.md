@@ -1,8 +1,16 @@
-*Next weekly meeting: 2024/05/22 14:00 Europe/London time*  
-- new prefixes: make final decision about new reserved prefixes
-- merge 25861
-- possibly change meeting time?
-- archiving of packages
+*Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
+*Next weekly meeting: 2024/05/29 14:00 Europe/London time*  
+
+## 2024-05-15
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@hannesm](https://github.com/hannesm)
+
+- Discussed [#25876 - moving away from weak hash algorithms](https://github.com/ocaml/opam-repository/issues/25876), moving forward with implementation (@hannesm) and PRs (reviews when the time come).
+- Agreed to reserve prefixes mentioned last week.
+    - Mention of the relation to the need for namespacing.
+    - Mention of the need for a lint check/warning.
+
+
 
 ## 2024-05-15
 
