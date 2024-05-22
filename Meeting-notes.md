@@ -1,7 +1,7 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 *Next weekly meeting: 2024/05/29 14:00 Europe/London time*  
 
-## 2024-05-15
+## 2024-05-22
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@hannesm](https://github.com/hannesm)
 
