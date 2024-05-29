@@ -12,6 +12,7 @@ Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https
     - we could add some config in the `opam` Docker images to make opam aware of the mirror by default
     - documentation about how to set up and use a mirror is important
 - keeping meeting time, scheduling should improve by outside changes :crossed_fingers: 
+- merging stronger-hash changes https://github.com/ocaml/opam-repository/issues/25876
 
 ## 2024-05-22
 
