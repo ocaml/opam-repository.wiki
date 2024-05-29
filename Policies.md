@@ -138,3 +138,24 @@ The current policies are the following:
 #### Reasoning:
 
 * opam-repository packages are expected to be able to install at any time. Packages have a checksum to verify there hasn't been any malicious or unexpected changes to the archive after downloading it. If the source archive were to be changed, everyone who tries to install it would only receive failures, and even if it was fixed in a subsequent PR, it would still break users who have not used `opam update`.
+
+## 12. Extra-files are prohibited (patches in the `files/` subdirectory)
+
+The [extra-files field](https://opam.ocaml.org/doc/Manual.html#opamfield-extra-files) is not allowed in this repository. Please use [extra-source](https://opam.ocaml.org/doc/Manual.html#opamsection-extra-sources) if you need to include external files.
+
+#### Reasoning:
+
+* opam-repository is trying to use a minimal amount of files and size, thus any files not required are prohibited.
+* For cryptographic signing of the repository, not allowing extra-files reduces the complexity thereof.
+
+See the [announcement](https://discuss.ocaml.org/t/ann-opam-repository-policy-change-checksums-no-md5-and-no-extra-files/14720) and [discussion](https://github.com/ocaml/opam-repository/issues/25876) for further details.
+
+## 13. Weak hash algorithms (md5) are prohibited
+
+To prepare opam-repository for signing, adding only weak hash algorithms as checksums is prohibited.
+
+#### Reasoning:
+
+* Weak hash algorithms would induce that cryptographic signatures would be weak, or would need another set of checksums. This is costly and convolutes the repository.
+
+See the [announcement](https://discuss.ocaml.org/t/ann-opam-repository-policy-change-checksums-no-md5-and-no-extra-files/14720) and [discussion](https://github.com/ocaml/opam-repository/issues/25876) for further details.
