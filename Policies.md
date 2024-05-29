@@ -143,6 +143,10 @@ The current policies are the following:
 
 The [extra-files field](https://opam.ocaml.org/doc/Manual.html#opamfield-extra-files) is not allowed in this repository. Please use [extra-source](https://opam.ocaml.org/doc/Manual.html#opamsection-extra-sources) if you need to include external files.
 
+#### Exceptions:
+
+* No exceptions
+
 #### Reasoning:
 
 * opam-repository is trying to use a minimal amount of files and size, thus any files not required are prohibited.
@@ -153,6 +157,10 @@ See the [announcement](https://discuss.ocaml.org/t/ann-opam-repository-policy-ch
 ## 13. Weak hash algorithms (md5) are prohibited
 
 To prepare opam-repository for signing, adding only weak hash algorithms as checksums is prohibited.
+
+#### Exceptions:
+
+* No exceptions
 
 #### Reasoning:
 
