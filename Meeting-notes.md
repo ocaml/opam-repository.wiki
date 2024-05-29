@@ -1,6 +1,18 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 *Next weekly meeting: 2024/05/29 14:00 Europe/London time*  
 
+
+## 2024-05-29
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@hannesm](https://github.com/hannesm), [@mseri](https://github.com/mseri)
+
+- Discussed release plans for `opam`
+- Discussed https://github.com/ocaml/opam-repository/issues/25954
+    - packages are mirrored on ipv4-reachable hosts
+    - we could add some config in the `opam` Docker images to make opam aware of the mirror by default
+    - documentation about how to set up and use a mirror is important
+- keeping meeting time, scheduling should improve by outside changes :crossed_fingers: 
+
 ## 2024-05-22
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@hannesm](https://github.com/hannesm)
