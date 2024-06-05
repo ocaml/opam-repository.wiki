@@ -1,5 +1,14 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
-*Next weekly meeting: 2024/05/29 14:00 Europe/London time*  
+*Next weekly meeting: 2024/06/12 14:00 Europe/London time*  
+
+
+## 2024-05-29
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@mseri](https://github.com/mseri)
+
+- https://github.com/ocaml/opam-repository/pull/26003 : discussing what to do, maybe we should move it to the archive-only, opened wikipage "Known stale package" to keep track
+- Discussed the distro list for the CI. We should be able to remove old-ish Debian 10. Question is open for Debian 11 (still within LTS range).
+- Discussed the possibility of automatically accepting some PRs: what critera? what changes to the CI? what policies? what exceptions?
 
 
 ## 2024-05-29
