@@ -2,6 +2,14 @@
 *Next weekly meeting: 2024/06/12 14:00 Europe/London time*  
 
 
+
+## 2024-06-12
+
+Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust)
+
+- https://github.com/ocaml/opam-repository/pull/26069 reviewed, merged, fixed, remerged
+
+
 ## 2024-05-29
 
 Present: [@kit-ty-kate](https://github.com/kit-ty-kate), [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@mseri](https://github.com/mseri)
