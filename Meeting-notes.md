@@ -1,6 +1,5 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
-*Next weekly meeting: 2024/06/12 14:00 Europe/London time*  
-
+*Next weekly meeting: 2024/06/19 14:00 Europe/London time*  
 
 
 ## 2024-06-12
