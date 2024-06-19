@@ -1,6 +1,17 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 *Next weekly meeting: 2024/06/19 14:00 Europe/London time*  
 
+Agenda:  
+https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close?
+
+
+## 2024-06-19
+
+Present: [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder)
+
+- Reviewing some PRs.
+- Discussed https://github.com/ocaml/opam-repository/pull/19229 but will discuss again next week with more maintainers.
+
 
 ## 2024-06-12
 
