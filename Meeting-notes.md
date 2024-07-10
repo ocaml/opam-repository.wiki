@@ -5,7 +5,7 @@ Agenda:
 https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close?
 
 
-## 2024-05-29
+## 2024-07-03
 
 Present: [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@mseri](https://github.com/mseri)
 
