@@ -5,6 +5,13 @@ Agenda:
 https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close?
 
 
+## 2024-07-10
+
+Present: [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@mseri](https://github.com/mseri)
+
+- Reviewing PRs, merging, etc.
+- Agreed to extract policu from https://github.com/ocaml/opam-repository/issues/23789 to simplify CI team discussion of the plan
+
 ## 2024-07-03
 
 Present: [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder), [@mseri](https://github.com/mseri)
