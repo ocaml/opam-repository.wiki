@@ -11,6 +11,7 @@ Present: [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](http
 
 - Reviewing PRs, merging, etc.
 - Agreed to extract policu from https://github.com/ocaml/opam-repository/issues/23789 to simplify CI team discussion of the plan
+- Cleaned up plan to ease the point above and clarify what is needed, see https://github.com/ocaml/opam-repository/issues/23789#issuecomment-2220562013
 
 ## 2024-07-03
 
