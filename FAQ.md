@@ -21,4 +21,7 @@ Simply go to these url at the path: `/cache/<name of checksum algorithm>/<first 
 For example, `dune.1.0.0`'s archive has the following checksum: `md5=7435bc09a3967bf6da01e6cb7d37ccc3` so the archive is available at the following url:
 - `https://opam.ocaml.org/cache/md5/74/7435bc09a3967bf6da01e6cb7d37ccc3`
 
-If none of the known repositories have the archive you are looking for, the last resort could be [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam). However note that the checksum will not be the same as with the original archive and thus should not be trusted at face value.
+If the original tarballs are available, we fist ask the maintainers to replace their tarballs with the ones from the cache.
+When this is not possible or they are reluctant, we upload them to the [opam-source-archives](https://github.com/ocaml/opam-source-archives) repository and update the opam files to point at the new location.
+
+Note that if none of the known repositories have the archive you are looking for, the last resort could be [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam). However note that the checksum will not be the same as with the original archive and thus should not be trusted at face value.
