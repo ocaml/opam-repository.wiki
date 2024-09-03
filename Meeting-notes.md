@@ -4,6 +4,7 @@
 Agenda:  
 - https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close? -- Shon closed it!
 - https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
+- https://github.com/ocaml/opam-repository/pull/26365
 - Set up "stale bot" to ping and suggest closure of old PRs?
 
 ## 2024-07-10
