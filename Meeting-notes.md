@@ -1,9 +1,10 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
-*Next weekly meeting: 2024/06/19 14:00 Europe/London time*  
+*Next weekly meeting: 2024/09/04 14:00 Europe/London time*  
 
 Agenda:  
-https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close?
-
+- https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close? -- Shon closed it!
+- https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
+- Set up "stale bot" to ping and suggest closure of old PRs?
 
 ## 2024-07-10
 
