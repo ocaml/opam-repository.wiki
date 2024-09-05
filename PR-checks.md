@@ -7,7 +7,7 @@
 ## For any additions:
 - make sure the opam-repo-ci linter succeeds (exceptions apply but there shouldn't be any "errors")
 - if the package uses dune, check that they use the standard way of calling dune. The `dune build`, `dune runtest` and `dune exec` command must have `-p %{name}%` or `--profile release` (**check in the Makefile if `make` is used**)
-- depopts should not contain any constraints (see note in the [opam manual](https://opam.ocaml.org/doc/Manual.html#opamfield-depopts)). Exceptions apply (e.g. see opam-file-format)
+- depopts should not contain any constraints (see note in the [opam manual](https://opam.ocaml.org/doc/Manual.html#opamfield-depopts)). Exceptions apply (e.g. see [opam-file-format](https://github.com/ocaml/opam-file-format/blob/9a01722ad6fd5463c2b8a40697f4c7ec44c60900/opam-file-format.opam#L14))
 - make sure that Jane Street packages that usually use the `v` prefix conversion for their version name, have said `v` prefix.
 - check that the known dependencies have an appropriate lower-bound constraint (for instance a package changed dramatically from one version to another and the package won't work with this version of the dependency). This is now checked by the CI `lower-bounds` tests, however it is to be noted that this test is an approximation and might not be 100% accurate
 - check that `{build}` dependencies are used properly (e.g. `ppx` packages should not have this tag). See the [opam manual](https://opam.ocaml.org/doc/Manual.html#Package-variables) for more information.
