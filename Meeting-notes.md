@@ -2,10 +2,21 @@
 *Next weekly meeting: 2024/09/04 14:00 Europe/London time*  
 
 Agenda:  
-- https://github.com/ocaml/opam-repository/pull/19229 rebase (with conflicts) and merge? or close? -- Shon closed it!
-- https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
-- https://github.com/ocaml/opam-repository/pull/26365
-- Set up "stale bot" to ping and suggest closure of old PRs?
+
+- Policy discussion around https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
+  - Proposed policy: opam only accepts packages which respect the sandbox
+    - Next steps:
+      - Discuss in maintenance team meeting
+      - Post RFC in discuss 
+- Policy discussion around MavKit https://github.com/ocaml/opam-repository/pull/26365
+  - Proposed policy: uniform enforcement
+  - What is the utility to the community of a fork of tezos packages
+  - Positioning given that the version is an RC
+- Stalebot or policy to deal with stale PRs?
+
+## 2024-09-18
+
+We discussed some policy stuff, and have agenda items for next meeting.
 
 ## 2024-07-10
 
