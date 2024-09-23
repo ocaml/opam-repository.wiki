@@ -13,6 +13,7 @@ Agenda:
   - What is the utility to the community of a fork of tezos packages
   - Positioning given that the version is an RC
 - Stalebot or policy to deal with stale PRs?
+- Email addresses for maintainers: https://github.com/ocaml/infrastructure/issues/152
 
 ## 2024-09-18
 
