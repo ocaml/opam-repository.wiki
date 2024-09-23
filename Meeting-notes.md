@@ -17,6 +17,8 @@ Agenda:
 
 ## 2024-09-18
 
+Present: [@raphael-proust](https://github.com/raphael-proust), [@shonfeder](https://github.com/shonfeder)
+
 We discussed some policy stuff, and have agenda items for next meeting.
 
 ## 2024-07-10
