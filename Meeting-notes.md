@@ -1,5 +1,5 @@
 *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
-*Next weekly meeting: 2024/09/04 14:00 Europe/London time*  
+*Next weekly meeting: 2024/10/16 13:00 Europe/London time*  
 
 Agenda:  
 
@@ -14,6 +14,7 @@ Agenda:
   - Positioning given that the version is an RC
 - Stalebot or policy to deal with stale PRs?
 - Email addresses for maintainers: https://github.com/ocaml/infrastructure/issues/152
+- Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
 
 ## 2024-09-18
 
