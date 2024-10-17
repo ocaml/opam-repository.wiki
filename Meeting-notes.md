@@ -3,6 +3,7 @@
 
 Agenda:  
 
+- Archive policy
 - Policy discussion around https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
   - Proposed policy: opam only accepts packages which respect the sandbox
     - Next steps:
@@ -15,6 +16,7 @@ Agenda:
 - Stalebot or policy to deal with stale PRs?
 - Email addresses for maintainers: https://github.com/ocaml/infrastructure/issues/152
 - Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
+- Disabling levenshtein distance checks: https://github.com/ocurrent/opam-repo-ci/issues/378
 
 ## 2024-09-18
 
