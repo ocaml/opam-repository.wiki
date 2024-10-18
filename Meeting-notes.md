@@ -1,4 +1,4 @@
-- [Meeting Calendar](https://calendar.google.com/calendar/embed?src=c_2b9141c2b2bef47ef6cc36270bc5609292136ec88b49bceb305beccabf57eace%40group.calendar.google.com&ctz=America%2FToronto)
+- [Meeting Calendar](https://calendar.google.com/calendar/embed?src=c_2b9141c2b2bef47ef6cc36270bc5609292136ec88b49bceb305beccabf57eace%40group.calendar.google.com)
 - *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 
 
