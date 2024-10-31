@@ -4,20 +4,33 @@
 
 Agenda:  
 
+- Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
+  - Lints for pre-releases: https://github.com/ocurrent/opam-repo-ci/issues/385
+
+## 2024-10-31
+
+present: @shonfeder, @mesri
+
 - Archive policy
+  - Shon will allocate time to helping move this forward
+  - Next steps:
+    - move policy and plan into wiki
+    - draft announcement for discuss
 - Policy discussion around https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
   - Proposed policy: opam only accepts packages which respect the sandbox
     - Next steps:
-      - Discuss in maintenance team meeting
-      - Post RFC in discuss 
-- Policy discussion around MavKit https://github.com/ocaml/opam-repository/pull/26365
-  - Proposed policy: uniform enforcement
-  - What is the utility to the community of a fork of tezos packages
-  - Positioning given that the version is an RC
-- Stalebot or policy to deal with stale PRs?
+      - Shon: Post RFC in discuss
+- How to keep PRs from getting stale?
+  - We have quite a few packages that are important and useful for the repo to land, but the person who opened the PR may not have the time to see the PR to total completion, e.g., https://github.com/ocaml/opam-repository/pull/25889
+  - In the past we had a "Stalebot", but we would need to keep re-opening these PRs it closed.
+  - What we think we need is a dedicated worker who can carve out dedicated time time to move these tricky packages thru.
+  - Often what we are encountering in these cases are limits of opam's current packaging abilities: e.g., trying to install LLVM deps or C deps.
+  - In such cases, it is valuable for the ecosystem for us to figure out how to extend opam's support. 
 - Email addresses for maintainers: https://github.com/ocaml/infrastructure/issues/152
-- Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
-  - Lints for pre-releases: https://github.com/ocurrent/opam-repo-ci/issues/385
+  - Marcello: this is too strict currently.
+  - Let's relax this. New requirements: must have an issue tracker, or else an email
+  - Next steps: shon to post updated policy suggestion on issue
+     - relax the linting check
 
 ## 2024-09-18
 
