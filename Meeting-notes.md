@@ -14,12 +14,12 @@ present: @shonfeder, @mesri
 - Archive policy
   - Shon will allocate time to helping move this forward
   - Next steps:
-    - move policy and plan into wiki
-    - draft announcement for discuss
+    - [ ] move policy and plan into wiki
+    - [ ] draft announcement for discuss
 - Policy discussion around https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
   - Proposed policy: opam only accepts packages which respect the sandbox
     - Next steps:
-      - Shon: Post RFC in discuss
+      - [ ] Shon: Post RFC in discuss
 - How to keep PRs from getting stale?
   - We have quite a few packages that are important and useful for the repo to land, but the person who opened the PR may not have the time to see the PR to total completion, e.g., https://github.com/ocaml/opam-repository/pull/25889
   - In the past we had a "Stalebot", but we would need to keep re-opening these PRs it closed.
@@ -29,8 +29,9 @@ present: @shonfeder, @mesri
 - Email addresses for maintainers: https://github.com/ocaml/infrastructure/issues/152
   - Marcello: this is too strict currently.
   - Let's relax this. New requirements: must have an issue tracker, or else an email
-  - Next steps: shon to post updated policy suggestion on issue
-     - relax the linting check
+  - Next steps: 
+     - [ ] shon to post updated policy suggestion on issue
+     - [ ] relax the linting check if all agree
 
 ## 2024-09-18
 
