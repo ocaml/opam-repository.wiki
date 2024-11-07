@@ -14,8 +14,8 @@ present: @shonfeder, @mesri
 - Archive policy
   - Shon will allocate time to helping move this forward
   - Next steps:
-    - [ ] move policy and plan into wiki
-    - [ ] draft announcement for discuss
+    - [X] move policy and plan into wiki
+    - [X] draft announcement for discuss
 - Policy discussion around https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
   - Proposed policy: opam only accepts packages which respect the sandbox
     - Next steps:
@@ -30,7 +30,7 @@ present: @shonfeder, @mesri
   - Marcello: this is too strict currently.
   - Let's relax this. New requirements: must have an issue tracker, or else an email
   - Next steps: 
-     - [ ] shon to post updated policy suggestion on issue
+     - [X] shon to post updated policy suggestion on issue: https://github.com/ocaml/infrastructure/issues/152
      - [ ] relax the linting check if all agree
 
 ## 2024-09-18
