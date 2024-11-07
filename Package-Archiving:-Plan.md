@@ -1,18 +1,18 @@
 
 # Philosophy
 
-The `opam-repository` is steadily growing, using a substantial amount of space and inodes. Yet a lot of packages have become stale or uninstallable. We could slim it sensibly and reduce power waste in the CI by starting pruning the uninstallable and unmaintained packges.
+The `opam-repository` is steadily growing, using a substantial amount of space and inodes. Yet a lot of packages have become stale or uninstallable. We could slim it significantly and reduce power and time waste in the CI and in local solves, by periodically pruning the uninstallable and unmaintained packages.
 
 # Plan
 
 ## Phase 0
 
 - Write and agree on the new policy for opam-repository
-    - [ ] Reach out the infra team to make sure they are ok with the proposed document #ci
-    - [ ] Publish it on the opam-repository wiki
-    - [ ] Write a discuss post to announce the new policy (with a roadmap) (follow up from https://discuss.ocaml.org/t/discussions-on-the-future-of-the-opam-repository/13898)
+    - [X] Reach out the infra team to make sure they are ok with the proposed document #ci
+    - [X] Publish it on the opam-repository wiki
+    - [X] Write a discuss post to announce the new policy (with a roadmap) (follow up from https://discuss.ocaml.org/t/discussions-on-the-future-of-the-opam-repository/13898)
     - [ ] advertise it on discord, mailing-list, ocaml-weekly-news, … https://ocaml.org/community
-    - [ ] write the motivation for the change in the discuss post
+    - [X] write the motivation for the change in the discuss post
 
 - [x] make sure everyone is using a version of opam >= to 2.1.6 or 2.2.0
 
