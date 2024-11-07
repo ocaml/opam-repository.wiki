@@ -7,6 +7,12 @@ Agenda:
 - Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
   - Lints for pre-releases: https://github.com/ocurrent/opam-repo-ci/issues/385
 
+## 2024-11-07
+
+present: @shonfeder, @mesri
+
+- Draft for archiving policy draft due for comments 
+
 ## 2024-10-31
 
 present: @shonfeder, @mesri
