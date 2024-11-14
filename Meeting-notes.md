@@ -6,6 +6,13 @@ Agenda:
 
 - Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
   - Lints for pre-releases: https://github.com/ocurrent/opam-repo-ci/issues/385
+- value of `notice-weeks` in archiving policy
+## 2024-11-14
+
+present: @raphael-proust, @shonfeder
+
+- Discussing agenda for OCSF meeting
+
 
 ## 2024-11-07
 
