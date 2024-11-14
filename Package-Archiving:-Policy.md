@@ -46,7 +46,7 @@ At regular intervals, no less than every six months, the opam repo maintainers w
 - If the package version falls outside the package's maintenance intent, it will be archived.
 - The package version's maintainers will be notified of the intent to archive.
   - Maintainers will have ${notice-weeks} weeks to fix the version so that it satisfies the criteria or approve of the archiving.
-  - If ${notice-weeks} passes without hearing from the maintainers, the package will be marked as unmaintained and a call for a new maintainer will be submitted to the community via https://discuss.ocaml.org/ under the `opam-repository` topic.
+  - If ${notice-weeks} passes without hearing from the maintainers, the package will be marked as unmaintained and a call for a new maintainer will be submitted to the community via [discuss.ocaml.org under the opam-repository topic](https://discuss.ocaml.org/tag/opam-repository).
   - If a new maintainer steps forward, they will have 1 week to fix the package version.
   - Otherwise, the package will be archived.
 
