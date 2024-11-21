@@ -4,9 +4,46 @@
 
 Agenda:  
 
+## 2024-11-21
+
+present: @shonfeder, @hannesm, @mseri
+
+- Archiving policy
+  - Hannes (via Robur) will take a on a contract to champion the archiving policy
+  - value of `notice-weeks` in archiving policy: 2
+  - Next step:
+     - @mseri will contact Gabriel and get the paperwork working
+     - Hannes:
+        - extend draft of announcement with list of initial archival candidates
+        - contact Anil to ask about creating the new
 - Policy discussion around policy and CI change management: https://gist.github.com/shonfeder/204d564cf246190368481ae5ee997dbd
   - Lints for pre-releases: https://github.com/ocurrent/opam-repo-ci/issues/385
-- value of `notice-weeks` in archiving policy
+  - Marcello:
+    - it is enough to ensure that all active maintainers formed consensus
+  - Process:
+    - Discuss in maintainer meeting
+    - Record decision in notes meeting notes
+    - Changes
+      - Policy changes will have an issue on opam-repository
+        - Then manifest in changes in the wiki
+      - CI changes will have an issue in opam-repo-ci
+        - Then manifest in changes a PR
+  - Next steps:
+    - Shon to record in wiki
+- octez and policy for very large release groups
+  - motivated by https://github.com/ocaml/opam-repository/pull/26890
+  - policy:
+    - We request that very large package releases proceed by first by releasing base packages
+    - We request removal of non-useful packages (e.g., example packages)
+  - Next steps:
+     - Marcello to comment on PR
+- macos issues with homebrew
+  - https://github.com/actions/runner-images/issues/10984
+  - we will be waiting for an upstream fix here
+- improving fault tolerance of CI runs
+  - When flaky internal CI errors occur (e.g., because of network issues), please report them here: https://github.com/ocurrent/opam-repo-ci/issues/391
+  - We will begin adding retries to those steps
+
 ## 2024-11-14
 
 present: @raphael-proust, @shonfeder
