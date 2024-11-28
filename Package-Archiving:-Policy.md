@@ -27,7 +27,7 @@ The current compiler cutoff threshold is `4.08`.
 
 This threshold is subject to change by the opam repo maintainers based on the oldest compiler available on maintained distributions.
 
-### Criteria for inclusion to the `opam-repository`
+### Criteria for inclusion to the primary repo (the default `opam-repository`)
 
 A version of a package may be published on the primary repo, and will continue to remain listed there, so long as the following criteria hold:
 
