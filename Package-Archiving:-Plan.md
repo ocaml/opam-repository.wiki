@@ -10,7 +10,7 @@ The `opam-repository` is steadily growing, using a substantial amount of space a
 - Write and agree on the new policy for opam-repository
     - [X] Reach out the infra team to make sure they are ok with the proposed document #ci
     - [X] Publish it on the opam-repository wiki
-    - [X] Write a discuss post to announce the new policy (with a roadmap) (follow up from https://discuss.ocaml.org/t/discussions-on-the-future-of-the-opam-repository/13898): https://docs.google.com/document/d/1jjD-COUOkJPlvakbce0izc4ljNr8CO9cI1TJAgEEg-o/edit?tab=t.0
+    - [X] Write a discuss post to announce the new policy (with a roadmap) (follow up from https://discuss.ocaml.org/t/discussions-on-the-future-of-the-opam-repository/13898): ~~https://docs.google.com/document/d/1jjD-COUOkJPlvakbce0izc4ljNr8CO9cI1TJAgEEg-o/edit?tab=t.0~~ now at https://pad.data.coop/yxLY_y3IRKKhwM24WzPFrQ#
     - [ ] Publish the post on discuss
     - [ ] advertise the post on discord, mailing-list, ocaml-weekly-news, … https://ocaml.org/community
     - [X] write the motivation for the change in the discuss post
@@ -20,9 +20,9 @@ The `opam-repository` is steadily growing, using a substantial amount of space a
 ## Phase 1
 
 ### Ready to implement
-- [ ] Create the `ocaml/opam-repository-archive` github repository
-    - Create a `repo` file
-    - Create a README.md
+- [x] Create the `ocaml/opam-repository-archive` github repository
+    - [x] Create a `repo` file
+    - [ ] Create a README.md see https://github.com/ocaml/opam-repository-archive/pull/1
         - explaining the role of the repo
         - explaining the uses of the repo (`opam repository add …`)
         - explaining the additional `x-` fields in the files
