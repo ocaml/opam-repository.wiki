@@ -6,6 +6,22 @@ Agenda:
 
 - 
 
+## 2024-11-28
+
+present: @shonfeder, @hannesm, @mseri
+
+- Reviewing Hannes' work on the archiving initiative
+  - Draft of announcement
+  - PR for archive repo https://github.com/ocaml/opam-repository-archive/pull/1/files#
+  - We all agreed that the current inclusion criteria IDs are a bit confusing in the context of an archived package's `x-reason-for-archival` field.
+    - We will move the policy documents into the repo, and fix this via a followup PR
+    - We agreed there are other benefits to moving the policy documents into the repo:
+       - Policy is visible when repo is checked out
+       - Changes to policy are more visible to opam users
+       - We can suggest and manage changes via PRs
+- @shonfeder: enabling branch protections could have helped prevent the breakage in https://github.com/ocaml/opam-repository/issues/26956
+  - @mseri: would be OK with enabling branch protections if we can do it in a way that is not too invasive and doesn't block cases when we do want to bypass some CI failures
+
 ## 2024-11-21
 
 present: @shonfeder, @hannesm, @mseri
@@ -70,8 +86,6 @@ present: @shonfeder, @mesri
     - [X] draft announcement for discuss
 - Policy discussion around https://github.com/ocaml/opam-repository/pull/24267 how to move this forward
   - Proposed policy: opam only accepts packages which respect the sandbox
-    - Next steps:
-      - [ ] Shon: Post RFC in discuss
 - How to keep PRs from getting stale?
   - We have quite a few packages that are important and useful for the repo to land, but the person who opened the PR may not have the time to see the PR to total completion, e.g., https://github.com/ocaml/opam-repository/pull/25889
   - In the past we had a "Stalebot", but we would need to keep re-opening these PRs it closed.
@@ -83,7 +97,7 @@ present: @shonfeder, @mesri
   - Let's relax this. New requirements: must have an issue tracker, or else an email
   - Next steps: 
      - [X] shon to post updated policy suggestion on issue: https://github.com/ocaml/infrastructure/issues/152
-     - [ ] relax the linting check if all agree
+     - [x] relax the linting check if all agree
 
 ## 2024-09-18
 
