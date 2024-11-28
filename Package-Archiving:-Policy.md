@@ -40,7 +40,7 @@ Note that this property is transitive along a package's dependency tree: if a pa
 
 ### Periodic pruning process
 
-At regular intervals, no less than every six months, the opam repo maintainers will reevaluate all packages to determine if they satisfy the [primary repo criteria](#primary-repo-criteria). Packages that do not will be subject to archiving, according to the following process:
+At regular intervals, no less than every six months, the opam repo maintainers will reevaluate all packages to determine if they satisfy the [primary repo criteria](#criteria-for-inclusion-to-the-primary-repo-the-default-opam-repository). Packages that do not will be subject to archiving, according to the following process:
 
 - If the package version falls outside the package's maintenance intent, it will be archived.
 - The package version's maintainers will be notified of the intent to archive.
