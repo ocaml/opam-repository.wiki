@@ -6,6 +6,18 @@ Agenda:
 
 - 
 
+## 2024-12-12
+
+present: @hannesm, @kit-ty-kate, @mseri
+
+- Archival of `available:false`. All ready for announcement
+- Tool to ping people of removed packages (not needed for phase 1) in progress by HAnnes
+- Opam admin check needs to run `-i`, so what is currently in the PR comment is too much, but anyways this is postponed to next phase
+- Discussed https://github.com/dra27/opam-repository/pull/20/files, we agree on merging it when the time comes since it improves the state of things. It is a bit confusing and it would be nice to have a streamlined default for availability. Marcello think that just using the available field is easier, but this is in any case something for later. The lint discussion is separate and should not affect that PR.
+- Discussed https://github.com/dra27/opam-repository/pull/21/files. It is there to break a chain of dependency between oca-base-compiler and ocaml-variants, but we should avoid surprises (modifying the installed compiler with extra flags unadvisedly) and this PR makes sure of it.
+- We should discuss what we should do for `deprecated` and `avoid-version` packages. Idea: move `deprecated` and alpha/beta/rc of opam and ocaml at phase 2, check with maintainers of `avoid-version` to mark them deprecated where possible (caveat: not make deprecated an avoid-version which has not yet a newer release).
+- Tricky: `opam admin check -i` (see https://github.com/ocaml/opam/pull/6335) should make sure that we are not making maintained packages uninstallable, but we may look into something manual that also checks the test and doc dependencies. We will explore both a new tool or relying on old ideas (https://github.com/ocaml-opam/Camelus/blob/c5a4511cfab48aece11a3f7229e23d4eccde7dc6/camelus_lib.ml#L962-L1020) or opam and see what works better.
+
 ## 2024-11-28
 
 present: @shonfeder, @hannesm, @mseri
