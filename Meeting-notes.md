@@ -8,7 +8,7 @@ Agenda:
 
 ## 2024-12-12
 
-present: @hannesm, @kit-ty-kate, @mseri
+present: @hannesm, @kit-ty-kate, @mseri, @raphael-p
 
 - Archival of `available:false`. All ready for announcement
 - Tool to ping people of removed packages (not needed for phase 1) in progress by HAnnes
