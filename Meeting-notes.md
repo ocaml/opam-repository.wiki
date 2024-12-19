@@ -4,7 +4,30 @@
 
 Agenda:  
 
-- 
+## 2024-12-19
+
+- Archiving project
+  - Packages with unavailable sources,
+  - Phase 1
+    - Confirming plans to execute archiving on January 1
+      - Is gpatch problems still an issue on MacOS
+        - Creates problems when MacOS when files are deleted
+        - Thanks to updates to opam distribution on macos we don't anticipate this being a problem for many
+        - But we will put info on this into the FAQ
+    - CI work for archiving policy
+      - Shon will take care of this (following https://github.com/yomimono/upperbound-constrainer/blob/master/src/main.ml)
+  - Phase 2
+    - Result package problems: https://github.com/ocaml/opam-repository/issues/24263
+  - should compilers < 4.08 be archived
+    - No, we think they should stay in the primary repo
+    - TODO: update policy with exception for compiler
+    - But Hannes will add post install message for packages < 4.08, noting that packages for this opam compiler will not be available
+  - Phase 3
+    - We will need some CI logic to validate packages eligible for removal (e.g., that they do not break reverse dependencies)
+      - Will we need opam.ci logic for revdep testing revdeps or packages to be removed 
+    - Centralized opam source cache as fallback could avoid us having to deal with future unavailable packages
+- Holidays!
+  - Many people out, so no meeting until Jan. 6th.
 
 ## 2024-12-12
 
