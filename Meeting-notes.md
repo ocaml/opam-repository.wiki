@@ -7,10 +7,9 @@ Agenda:
 ## 2024-12-19
 
 - Archiving project
-  - Packages with unavailable sources,
   - Phase 1
     - Confirming plans to execute archiving on January 1
-      - Is gpatch problems still an issue on MacOS
+      - Is gpatch problem still an issue on MacOS
         - Creates problems when MacOS when files are deleted
         - Thanks to updates to opam distribution on macos we don't anticipate this being a problem for many
         - But we will put info on this into the FAQ
