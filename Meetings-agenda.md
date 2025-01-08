@@ -5,6 +5,9 @@
 For the next meeting:
 
 * discuss x-maintenance-intent syntax
+  - Daniel requesting "maintain the latest version and the last version compatible with a given OCaml compiler version"
+  - https://github.com/ocaml/opam/issues/6348#issuecomment-2576275385
+  - https://github.com/ocaml/merlin/issues/1879#issuecomment-2577981321
 * discuss the use of `flags: deprecated`
 * call for more opam-repository maintainers?
 
