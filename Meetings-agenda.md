@@ -4,9 +4,9 @@
 
 For the next meeting:
 
-* Take a decision for https://github.com/ocaml/opam-repository/pull/24677
-* Discuss the change https://github.com/ocaml/opam-repository/pull/25573
-* Revise the decision https://github.com/ocaml/opam-repository/pull/25484
+* discuss x-maintenance-intent syntax
+* discuss the use of `flags: deprecated`
+* call for more opam-repository maintainers?
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
