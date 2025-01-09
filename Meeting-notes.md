@@ -2,7 +2,31 @@
 - *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 
 
-Agenda:  
+Agenda:
+
+## 2025-01-09
+
+- present: Kate, Hannes, Raphael, Marcello
+- ocaml-community/meta: new "lax" opam repo
+  - https://github.com/ocaml-community/meta/issues/45
+  - most maintainers are not worried, thinks this could be a good place for experimentation
+  - Shon is worried: thinks it may cause fragmentation of the ecosystem, thinks it would be much more helpful for those interested to participate in opam repo maintenance
+  - motivated by the number of open PRs in part?
+- discuss x-maintenance-intent syntax
+  - Daniel requesting "maintain the latest version and the last version compatible with a given OCaml compiler version"
+    - A syntax like `(latest)-(latest-compat-with-ocaml.4.14)` was suggested. Also like `(latest).(latest) { with ocaml.4.14 }`
+  - https://github.com/ocaml/opam/issues/6348#issuecomment-2576275385
+  - https://github.com/ocaml/merlin/issues/1879#issuecomment-2577981321
+    - How do we accommodate additional components in versions? E.g., `(latest)-(latest)`?
+    - How flexible should we be?
+  - Raphael will develop a prototype to try to work out the semantics
+- discuss the use of `flags: deprecated`
+  - Kate: seems to overlap with maintenance intent. So what is the need for deprecated flag if we already have
+  - Shon: my expectation is that "deprecated" packages may be maintained, but it is a notice that it will be going away.
+  - Hannes: Previously discussed that `deprecated` discussed as a way to help guide archiving of specific older packages
+- call for more opam-repository maintainers?
+- new meeting time
+  - 15CET
 
 ## 2024-12-19
 
