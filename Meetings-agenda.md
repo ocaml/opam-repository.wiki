@@ -4,11 +4,9 @@
 
 For the next meeting:
 
-* discuss x-maintenance-intent syntax
-  - Daniel requesting "maintain the latest version and the last version compatible with a given OCaml compiler version"
-  - https://github.com/ocaml/opam/issues/6348#issuecomment-2576275385
-  - https://github.com/ocaml/merlin/issues/1879#issuecomment-2577981321
-* discuss the use of `flags: deprecated`
+* decision needed for phase 3:
+  - which packages to archive (x-maintenance-intent only, or also "flags: deprecated")?
+  - should there be a "x-maintained: BOOL" field (for e.g. compiler pre-releases)?
 * call for more opam-repository maintainers?
 
 Typical tasks:
