@@ -4,11 +4,6 @@
 
 For the next meeting:
 
-* decision needed for phase 3:
-  - which packages to archive (x-maintenance-intent only, or also "flags: deprecated")?
-  - should there be a "x-maintained: BOOL" field (for e.g. compiler pre-releases)? -- that'd as well allow private opam-repositories/packages to declare "please don't remove this specific package/version, e.g. by putting `x-maintained: true` in `cohttp.0.2.4.99-4` (maybe best with a comment when and why (and by whom) this was added))
-  - what is the default of `x-maintenance-intent`? There's no documentation about it, being it `"[(any)]"` or `"[(latest)]"`? I'm all in for the latter.
-  - all the three points above should be settled and then announced.
 * call for more opam-repository maintainers?
 
 Typical tasks:
