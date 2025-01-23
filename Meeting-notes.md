@@ -1,8 +1,8 @@
 # Meeting Info
 
-- Anyone with an interest in the opam repository is *welcome to join*!
-- The *schedule for meetings* is in the [meeting calendar](https://calendar.google.com/calendar/embed?src=c_2b9141c2b2bef47ef6cc36270bc5609292136ec88b49bceb305beccabf57eace%40group.calendar.google.com).
-- *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
+- Anyone with an interest in the opam repository is **welcome to join**!
+- The **schedule for meetings** is in the [meeting calendar](https://calendar.google.com/calendar/embed?src=c_2b9141c2b2bef47ef6cc36270bc5609292136ec88b49bceb305beccabf57eace%40group.calendar.google.com).
+- **Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)**  
 
 
 # Next Agenda:
