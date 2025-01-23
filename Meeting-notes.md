@@ -2,13 +2,16 @@
 - *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 
 
-Agenda:
+# Next Agenda:
+
+* call for more opam-repository maintainers?
+
+# Meeting Notes
 
 ## 2025-01-23
 
 Present: Marcello, Shon
 
-* call for more opam-repository maintainers?
 * https://github.com/ocaml/opam-repository/pull/27291:
   - Question abut naming of `conf-sysinfo` on freebsd.
 * fyi for future ocaml releases https://github.com/ocaml/opam-repository/pull/27227
