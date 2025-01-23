@@ -4,6 +4,29 @@
 
 Agenda:
 
+## 2025-01-23
+
+Present: Marcello, Shon
+
+* call for more opam-repository maintainers?
+* https://github.com/ocaml/opam-repository/pull/27291:
+  - Question abut naming of `conf-sysinfo` on freebsd.
+* fyi for future ocaml releases https://github.com/ocaml/opam-repository/pull/27227
+  - Need to add note to https://github.com/ocaml/opam-repository/wiki/PR-checks
+* Lags in CI that are slowing down repo maintenance
+* Concerns around opam intent
+  - Shon: worried that the complexity and our solution is going to create many small complexities and edge cases
+  - Marcello: agree, but given the existing social practices and database formats, something like this seems necessary, or else we need 
+  - Action items:
+     - Note the concession on this being a sub-optimal solution
+     - Note the rationale to expedite, and the awareness that relocating the 
+     - Update the policy noting that the expectation is that maintenance intent is just `(latest)`
+     - Shon to add comment and merge
+* Question about opam source change?
+  - Decided to add packaging version increase
+  - Action items:
+    - Update the wiki guide to reflect this.
+
 ## 2025-01-09
 
 - present: Kate, Hannes, Raphael, Marcello
