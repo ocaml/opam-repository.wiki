@@ -4,9 +4,6 @@
 
 For the next meeting:
 
-* call for more opam-repository maintainers?
-* https://github.com/ocaml/opam-repository/pull/27291
-* fyi for future ocaml releases https://github.com/ocaml/opam-repository/pull/27227
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
