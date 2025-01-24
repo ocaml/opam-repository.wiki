@@ -1,37 +1,33 @@
-# Meeting Info
-
-- Anyone with an interest in the opam repository is **welcome to join**!
-- The **schedule for meetings is [meeting calendar](https://calendar.google.com/calendar/embed?src=c_2b9141c2b2bef47ef6cc36270bc5609292136ec88b49bceb305beccabf57eace%40group.calendar.google.com)**.
-- The **meeting place is [jitsi](https://meet.jit.si/opam-repo-meeting)**  
+- [Meeting Calendar](https://calendar.google.com/calendar/embed?src=c_2b9141c2b2bef47ef6cc36270bc5609292136ec88b49bceb305beccabf57eace%40group.calendar.google.com)
+- *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 
 
-# Next Agenda:
+Agenda:
 
-* call for more opam-repository maintainers?
+## 2025-01-16
 
-# Meeting Notes
+- short demo of code for intent matching (git repo incoming)
+- intent field discussion
+    - we need `x-maintained` boolean field which applies to a single version of a package and overwrites maintenance-intent
+    - what default should we have for maintenance intent:
+        - any? that's the current behaviour, we should have that as default for now and switch to a different one later
+        - latest?
+        - latest for each ocaml version? (latest compatible with 4.08, latest for 4.09, etc.) possibly a simpler thing is to say that intents (default or otherwise) apply to each version of ocaml separately, we probably don't want to deal with OSes and other "platform"/"system" compatibility
+- survey of current uses of `x-maintenance-intent`
 
-## 2025-01-23
+```
+   2  [ "(latest)"  "(latest-1)"  "(latest-2)"  "(latest-3)"  "(latest-4)" ]
+   1  [ "(latest)" "(latest-1)" ]
+   6  [ "(latest)" "(latest)-414" ]
+ 128  [ "(latest)" ]
+   3  [ "(none)" ]
+   1  ["(any).(any).(latest)"]
+ 105  ["(latest)"]
+   6  [("latest")]
+   1  "(latest)" 
+```
 
-Present: Marcello, Shon
-
-* https://github.com/ocaml/opam-repository/pull/27291:
-  - Question abut naming of `conf-sysinfo` on freebsd.
-* fyi for future ocaml releases https://github.com/ocaml/opam-repository/pull/27227
-  - Need to add note to https://github.com/ocaml/opam-repository/wiki/PR-checks
-* Lags in CI that are slowing down repo maintenance
-* Concerns around opam intent
-  - Shon: worried that the complexity and our solution is going to create many small complexities and edge cases
-  - Marcello: agree, but given the existing social practices and database formats, something like this seems necessary, or else we need 
-  - Action items:
-     - Note the concession on this being a sub-optimal solution
-     - Note the rationale to expedite, and the awareness that relocating the 
-     - Update the policy noting that the expectation is that maintenance intent is just `(latest)`
-     - Shon to add comment and merge
-* Question about opam source change?
-  - Decided to add packaging version increase
-  - Action items:
-    - Update the wiki guide to reflect this.
+- discussed https://github.com/ocaml/opam-repository/pull/26917/: going to merge
 
 ## 2025-01-09
 
