@@ -2,7 +2,31 @@
 - *Meeting place: [jitsi](https://meet.jit.si/opam-repo-meeting)*  
 
 
-Agenda:
+# Agenda for next meeting
+
+
+# Meeting notes
+
+## 2025-01-30
+
+- Archiving effort
+  - phase 2 starting on saturday
+    - No concerns have been raised about moving the supported compiler version to 4.08
+    - This will be merged on Saturday!
+  - Planning to start working on algorithm for removing files for next phase
+    - Will be experimenting with `x-maintenance-intent` parsing library.
+- How to deal with raising concerns about processes as they arise? (E.g., with
+  the archiving effort and processes.)
+  - Discord is not a good medium for having ongoing discussion about more
+    nuanced stuff.
+    - But when we do use it, being sure to provide cross-references and context
+      would be helpful.
+  - A document with open questions and concerns as they arise would be useful.
+    - We will keep such a document in the wiki to record the considerations
+- Call for new maintainers
+  - Shon to draft a call for new maintainers, we can discuss where all to share
+    it next week.
+
 
 ## 2025-01-16
 
