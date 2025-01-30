@@ -8,7 +8,7 @@
 # Meeting notes
 
 ## 2025-01-30
-
+- present: Hannes, Raphael, Shon
 - Archiving effort
   - phase 2 starting on saturday
     - No concerns have been raised about moving the supported compiler version to 4.08
