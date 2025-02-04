@@ -4,6 +4,7 @@
 
 # Agenda for next meeting
 
+- Encouragement to raise CI issues as they arise
 
 # Meeting notes
 
