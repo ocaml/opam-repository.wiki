@@ -8,6 +8,23 @@
 
 # Meeting notes
 
+## 2025-02-06
+- present: Hannes, Raphael, Shon
+- Archiving effort (Hannes)
+  - Phase 2
+    - packages not supporting >= 4.08 are archived
+    - packages not supporting >= 4.08.0 are to be archived
+  - Turning now to incorporating `x-maintenance-intent`
+    - The semantics here have been updated to mean "latest version that builds
+      on all compilers supported by the primary repo"
+        - Shon: I find this extremely confusing frm a package author's intent
+        - Hannes: the aim is to ensure we don't end up with an effectively empty
+          packages repo on old supported versions of compiler.
+        - Shon: Perhaps we should update policy to state that this is a property
+          we want to maintain (i.e., keep working packages for supported
+          versions even if they are older than the maintained version), rather
+          than stating this as part of the 
+
 ## 2025-01-30
 - present: Hannes, Raphael, Shon
 - Archiving effort
