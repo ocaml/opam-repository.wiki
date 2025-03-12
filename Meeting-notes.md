@@ -4,7 +4,8 @@
 
 # Agenda for next meeting
 
-- Encouragement to raise CI issues as they arise
+- semgrep and name squatting
+- Call for more participants
 
 # Meeting notes
 
