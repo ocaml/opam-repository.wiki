@@ -6,6 +6,7 @@
 
 - semgrep and name squatting
 - Call for more participants
+- Draft call for new maintainers https://hackmd.io/K3w5N9B-RBa2U3WIWqkbew#
 
 # Meeting notes
 
