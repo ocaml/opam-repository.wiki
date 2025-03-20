@@ -4,11 +4,17 @@
 
 # Agenda for next meeting
 
-- semgrep and name squatting
-- Call for more participants
-- Draft call for new maintainers https://hackmd.io/K3w5N9B-RBa2U3WIWqkbew#
-
 # Meeting notes
+
+## 2025-03-20
+- present: Shon, Marcello
+- Draft call for new maintainers https://hackmd.io/K3w5N9B-RBa2U3WIWqkbew#
+  - Marcello is happy with it.
+  - Next up: get Raphael's OK/input and then post
+- name squatting (e.g., for semgrep)
+  - name-squatting with dummy packages is against or policies
+  - we currently have no support for namespaces
+  - the way to claim the name-space is to publish an alpha version
 
 ## 2025-02-06
 - present: Hannes, Raphael, Shon
