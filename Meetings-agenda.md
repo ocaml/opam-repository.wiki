@@ -3,7 +3,7 @@
 * Add any major changes (CI, new maintainers, …) to the [meeting notes](https://github.com/ocaml/opam-repository/wiki/Meeting-notes)
 
 For the next meeting:
-* make a decision about https://github.com/ocaml/opam-repository/pull/27607
+* make a decision about https://github.com/ocaml/opam-repository/pull/23330
 * 
 
 
