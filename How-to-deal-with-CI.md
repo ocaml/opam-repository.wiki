@@ -37,3 +37,4 @@ Annex
 -----
 
 * `x-ci-accept-failures` is a custom [extra field](https://opam.ocaml.org/doc/Manual.html#opamfield-extra-fields) used in opam-repository. The syntax for this field is the following: `x-ci-accept-failures: [ "<platform>" ... ]`, where `<platform>` is a certain platform tested by opam-repo-ci. The list of platforms is found under "Operating Systems" in [the generated documentation for tested platforms](https://github.com/ocurrent/opam-repo-ci/blob/master/doc/platforms.md#operating-systems).  You can also find a platform you want to ignore from the logs of a CI job, by looking for lines similar to `if opam show -f x-ci-accept-failures: "$pkg" | grep -qF "\"opensuse-tumbleweed\""`. In this case, `opensuse-tumbleweed` is the platform.
+* sometimes one needs to see more verbose logs of what is going on. This can be partially achieved adding `flags: verbose` to the package (note that this line should be removed before merging it!)
