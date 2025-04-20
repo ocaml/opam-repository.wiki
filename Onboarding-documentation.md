@@ -1,5 +1,5 @@
 ## For new maintainers:
-* triaging rights give you access to labelling issues, add new labels, close issues or PRs, assign issues/PRs (on top of being able to comment on prs and issues that everyone has)
+* triaging rights give you access to labelling issues, add new labels, close issues or pull requests (PRs), assign issues/PRs (on top of being able to comment on prs and issues that everyone has)
 
 * this will give you the occasion to try and review PRs, learn the ropes while doing that and label PRs that you think are ready to go as `consider for merge` so that maintainers with merge rights can do their job faster
 
