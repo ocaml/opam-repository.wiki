@@ -6,6 +6,20 @@
 
 # Meeting notes
 
+## 2025-05-08
+
+- present: @shonfeder @aguluman @Randy @mikejeuga @lubegasimon
+- Shon gave a tour of the repo. High level explanation of the subdirectories
+- Talked about ocaml/opam
+- Talked about dune-release & opam-publish
+- Looking at merging a PR (smtml )
+  - What to do with specific permissions (merge vs triage)
+- How to look at specific tagged PR ?
+- Shon's view on how to look at PR to review
+  - Merged [smtml.0.7.0](https://github.com/ocaml/opam-repository/commit/dcac0aa432da1232dd67c39421b0b6a9eb75d469)
+  - We looked at [a merge problem](https://github.com/ocaml/opam-repository/pull/27768) and went into digging the opam-ci break
+  - Looked at how we can help out the publishing author.
+
 ## 2025-03-20
 - present: Shon, Marcello
 - Draft call for new maintainers https://hackmd.io/K3w5N9B-RBa2U3WIWqkbew#
