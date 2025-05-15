@@ -6,6 +6,34 @@
 
 # Meeting notes
 
+## 2025-05-14
+
+- present: Jay, Marcello, Raphael, Andre, Ivan, Manas, Make, Shon
+- We did another round of intros
+- overview on what we are usual doing during meetings.
+  - Raphael: 
+    - Most work happens async
+    - Strategic discussions
+    - Sometimes we are triaging during the meetings, but it's not our primary effort.
+  - Marcello:
+    - Also good time for policy discussions
+- Manas:
+  - Windows on the repo?
+  - Raphael: we definitely need help with Windows on opam
+  - Manas: I would like to really focus on Windows, and feel free to tag me!
+  - Areas where Windows focused work can already be helpful:
+    - Fixing packages that are marked as not available on Windows
+    - Helping debug problems on Windows
+    - Helping repair/develop CI
+- Mike:
+  - What is the preferred communication if new maintainer?
+  - If we think we have a good idea of what is needed on a PR, do just approve the PR?
+  - Raphael:
+    - You can remark that you have reviewed PRs in the comments and add your reviews.
+    - Feedback on PRs for things to fix is very helpful.
+    - Questions are welcome.
+    - Questions on Discord also always welcome!
+
 ## 2025-05-08
 
 - present: @shonfeder @aguluman @Randy @mikejeuga @lubegasimon
