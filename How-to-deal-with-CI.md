@@ -4,19 +4,49 @@
 
 The CI we run on the opam-repository checks that newly published packages and package updates can integrate correctly with the existing ecosystem of opam packages.
 
-To this end, we run the following tests
+To this end, we run the following checks:
 
-  * a [lint check](https://en.wikipedia.org/wiki/Lint_(software)) on every opam file
-  * for each packages added or modified in a significant way, check if the package builds and its tests run correctly:
-    * on all "recent" OCaml compilers, as defined by [Ocaml_version.recent](https://github.com/ocurrent/ocaml-version/blob/main/ocaml_version.ml#L248)
-    * on different Linux distributions, FreeBSD and macOS
-    * on different architectures (arm64, ppc64le, s390x, x86_32, arm32)
-    * with different versions of opam (2.0, 2.1, 2.2, 2.3, dev)
-    * with different options unabled in the compiler (flambda, frame-pointer, bytecode-only, naked-pointers, etc.)
-    * when using the oldest possible versions of the specified dependencies
-  * check that all of a package's "reverse dependencies" (i.e., the set of packages that depend on the updated or newly published package) and build and pass tests
+### a [lint check](https://en.wikipedia.org/wiki/Lint_(software))
 
-Here is an up to date report of all the [Platforms Tested on the Opam Repository CI](https://github.com/ocurrent/opam-repo-ci/blob/master/doc/platforms.md).
+On every opam file in the PR, we check for [an extensive list of linting errors](https://github.com/ocurrent/opam-repo-ci/blob/master/opam-ci-check/lint/lint_error.ml).
+
+### build and test
+
+For each packages added or modified, we run the following tests:
+
+### Platform
+
+An up to date list of our build matrix is available in [Platforms Tested on the Opam Repository CI](https://github.com/ocurrent/opam-repo-ci/blob/master/doc/platforms.md). The axes of matrix are as follows:
+
+#### OCaml compilers
+
+We check that the package can be installed will all "recent" OCaml compilers consistent with its package dependency constraints, as defined by [Ocaml_version.recent](https://github.com/ocurrent/ocaml-version/blob/main/ocaml_version.ml#L248)
+
+#### Operating systems
+
+We build and test the package on most popular Linux distros, FreeBSD, MacOS, and have experimental support for Windows.
+
+#### Architectures
+
+We build and test the package on a variety of different architectures, including arm64, ppc64le, s390x, x86_32, and arm32
+
+#### Opam versions
+
+We build and test with all "live" versions of opam (e.g., 2.0, 2.1, 2.2, 2.3, dev), where "live" means the version is in development, or is still available in the official package repositories of supported distros.
+
+#### Compiler variants
+
+We build and test with different options enabled in the compilert; e.g., flambda, frame-pointer, bytecode-only, naked-pointers, etc.
+
+#### Dependency lower bounds
+
+We build and test the package using the oldest possible versions of its dependencies, as determined by the opam solver, and limited by the explicit constraints in the `opam` file. See [How do i test lower-bounds locally?](https://github.com/ocaml/opam-repository/wiki/FAQ#how-do-i-test-lower-bounds-locally).
+
+### Reversed dependencies
+
+Finally, we check that all of a package's "reverse dependencies" (i.e., the set of packages that depend on the updated or newly published package) can build and pass tests.
+
+Failure indicates either an unintended breaking API change or the need to add upper bounds to the dependencies. See [Revdeps](https://github.com/ocaml/opam-repository/wiki/Revdeps).
 
 ## Finding the CI results
 
