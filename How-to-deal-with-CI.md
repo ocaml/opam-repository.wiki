@@ -14,19 +14,19 @@ On every opam file in the PR, we check for [an extensive list of linting errors]
 
 For each packages added or modified, we run the following tests:
 
-### Platform
+#### Platform
 
 An up to date list of our build matrix is available in [Platforms Tested on the Opam Repository CI](https://github.com/ocurrent/opam-repo-ci/blob/master/doc/platforms.md). The axes of matrix are as follows:
 
-#### OCaml compilers
+##### OCaml compilers
 
 We check that the package can be installed will all "recent" OCaml compilers consistent with its package dependency constraints, as defined by [Ocaml_version.recent](https://github.com/ocurrent/ocaml-version/blob/main/ocaml_version.ml#L248)
 
-#### Operating systems
+##### Operating systems
 
 We build and test the package on most popular Linux distros, FreeBSD, MacOS, and have experimental support for Windows.
 
-#### Architectures
+##### Architectures
 
 We build and test the package on a variety of different architectures, including arm64, ppc64le, s390x, x86_32, and arm32
 
@@ -38,7 +38,7 @@ We build and test with all "live" versions of opam (e.g., 2.0, 2.1, 2.2, 2.3, de
 
 We build and test with different options enabled in the compilert; e.g., flambda, frame-pointer, bytecode-only, naked-pointers, etc.
 
-#### Dependency lower bounds
+### Dependency lower bounds
 
 We build and test the package using the oldest possible versions of its dependencies, as determined by the opam solver, and limited by the explicit constraints in the `opam` file. See [How do i test lower-bounds locally?](https://github.com/ocaml/opam-repository/wiki/FAQ#how-do-i-test-lower-bounds-locally).
 
