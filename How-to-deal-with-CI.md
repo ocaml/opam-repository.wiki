@@ -6,11 +6,11 @@ The CI we run on the opam-repository checks that newly published packages and pa
 
 To this end, we run the following checks:
 
-### a [lint check](https://en.wikipedia.org/wiki/Lint_(software))
+### Lint checking
 
 On every opam file in the PR, we check for [an extensive list of linting errors](https://github.com/ocurrent/opam-repo-ci/blob/master/opam-ci-check/lint/lint_error.ml).
 
-### build and test
+### Build and test
 
 For each packages added or modified, we run the following tests:
 
