@@ -6,6 +6,34 @@
 
 # Meeting notes
 
+## **2025-05-22**
+
+* present: Jay, Andre, Ivan, Manas, Shubham, Mike, Chukwuma  
+* Sharing updates about our research and work  
+* Shubham:   
+  * I’ll work on the revdeps issue we’ve discussed with Shon in Discord  
+  * Ivan: If you need any help with this, feel free to ping core maintainers or any of us present on the meeting  
+* Ivan:  
+  * Shared an update regarding triaged and merged PRs. Common problems: some can be addressed using “How to deal with the CI” wiki, and some (like flambda) is just happening and you need to know about them  
+  * Mike: I believe in two ways of work. Solo researching but also collaborating in groups. We can go over the opam-repo-ci to get a better understanding on how it works  
+  * Ivan: I can do that collaboration as well. Tomorrow or next week. We can pick the time that can work for everyone who wants to join  
+  * Chukwuma: I’d like to join as well  
+* Mike:  
+  * There happened a small communication on [opam-repo-ci\#424](https://github.com/ocurrent/opam-repo-ci/issues/424) issue, I’m working on that  
+  * Ivan: No problem. Just leave a comment, so everyone knows about it  
+* Jay:  
+  * I pre-triaged a few PRs. One had similar issue with flambda, and the other I helped to fix  
+* Andre:  
+  * I was observing how people handle the PRs. I took [\#27877](https://github.com/ocaml/opam-repository/pull/27877), saw the error and actually wanted to fix the thing as the error was very clear. Unfortunately, I did not have additional 30-40 minutes at the time though, so I ended up doing nothing. Yet I could’ve just looked at the CI like Marcello did and leave the comment with questions  
+  * Mike: Maintainers will probably know their package better than we do, so we can just flag an issue  
+  * Ivan: I think of us more like moderators of something. It’s not our role to fix things, we just need to point package publishers in the right direction and they can handle the rest  
+  * Andre: Yes, I just need to change a mindset a little bit  
+* Jay:  
+  * Do we need to post a pre-triaged PRs to the Discord?  
+  * Mike: I don’t think so. It’s good for our visibility but people will anyway saw comments on GitHub  
+  * Ivan: I do it because we can make the waiting time from the PR opening to merging much smaller. I think it’s a good experience for people who submit packages.
+
+
 ## 2025-05-14
 
 - present: Jay, Marcello, Raphael, Andre, Ivan, Manas, Make, Shon
