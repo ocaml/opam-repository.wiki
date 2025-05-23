@@ -42,7 +42,7 @@ We build and test with different options enabled in the compilert; e.g., flambda
 
 We build and test the package using the oldest possible versions of its dependencies, as determined by the opam solver, and limited by the explicit constraints in the `opam` file. See [How do i test lower-bounds locally?](https://github.com/ocaml/opam-repository/wiki/FAQ#how-do-i-test-lower-bounds-locally).
 
-### Reversed dependencies
+### Reverse dependencies
 
 Finally, we check that all of a package's "reverse dependencies" (i.e., the set of packages that depend on the updated or newly published package) can build and pass tests.
 
