@@ -76,6 +76,7 @@ However there are some known errors that we currently ignore:
 - missing system binaries from a distribution or missing system configuration. Using `x-ci-accept-failures` (see annex for more details) can help ignore those failures if the targetted platforms require something that can be dealt with manually but not in CI. Using the `available` field can also help if a certain platform will never work (e.g. uses x86_64 assembly, …).
 - `(failed: Sorry, resolution of the request timed out.)` errors on older opam versions (2.0, 2.1, and 2.2). See https://github.com/ocurrent/opam-repo-ci/issues/354
 - When modifying older packages, errors that existed before the PR can be ignored if the cause of the error stays the same.
+- When `conf-*` packages are added or updated, if the required system dependencies cannot be installed from distro package managers, then the CI for the affected platforms will fail. However, if it is still possible for a user to install the package by other means (e.g., via a non-standard package manager, or by building from source) we still want to allow the package to be published. If, however the package cannot be installed on a platform *in principle* then we should mark the package as having limited availability to the supported platforms, via the [`available`](https://opam.ocaml.org/doc/Manual.html#opamfield-available) field.
 
 ### Unexpected errors
 
