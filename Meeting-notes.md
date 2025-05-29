@@ -6,6 +6,15 @@
 
 # Meeting notes
 
+## **2025-05-29**
+
+* present: Marcello, Ivan, Manas, Shubham, Mike, Chukwuma
+* Ivan: status of the [ocaml-ci](https://github.com/ocurrent/opam-repo-ci/pull/433). We agree that removing the redundant check is ok, since in recent years it was only noticed in false positives
+* Ivan: CI issues with release of compiler packages. This is complex, brittle and rarely a real issue for us, so it is better probably to not do anything
+* shubham: documentation is in progress to understand reverse dependencies, the [current draft is here](https://gist.github.com/shubhamkumar13/38a051594e0e4a45963d8305ffa7c340)
+* Action point: double check status for triaging org members, to add new members
+* parallel triaging
+
 ## **2025-05-22**
 
 * present: Jay, Andre, Ivan, Manas, Shubham, Mike, Chukwuma  
