@@ -14,7 +14,7 @@
 * shubham: documentation is in progress to understand reverse dependencies, the [current draft is here](https://gist.github.com/shubhamkumar13/38a051594e0e4a45963d8305ffa7c340)
 * Action point: double check status for triaging org members, to add new members
 * parallel triaging. Discussion on common first release errors in https://github.com/ocaml/opam-repository/pull/27936
-* Ivan: freebsd failures. Opened an issue at https://github.com/ocurrent/opam-repo-ci/issues/437 (will be moved to ocaml/infrastructure where it should belong)
+* Ivan: freebsd failures. Opened an issue at https://github.com/ocurrent/opam-repo-ci/issues/437 but was fixed in the meantime, we will reopen it if needed (and on ocaml/infrastructure where it belongs)
 
 ## **2025-05-22**
 
