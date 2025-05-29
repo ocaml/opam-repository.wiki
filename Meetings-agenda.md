@@ -3,9 +3,7 @@
 * Add any major changes (CI, new maintainers, …) to the [meeting notes](https://github.com/ocaml/opam-repository/wiki/Meeting-notes)
 
 For the next meeting:
-* make a decision about https://github.com/ocaml/opam-repository/pull/23330
 * 
-
 
 Typical tasks:
 * Are there been any change in the infrastructure? (opam-repo-ci, machines, Github Actions, …)
