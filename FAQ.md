@@ -6,6 +6,8 @@ opam install --solver=builtin-0install "--criteria=+count[version-lag,solution]"
 ```
 in a fresh local switch at the root of the project you want to test.
 
+You may also want to incorporate this into your CI, as shown in [modern-ocaml](https://github.com/Khady/modern-ocaml/blob/main/.github/workflows/build-test.yml#L41) example project.
+
 ## A package (subtly) breaks in version < N and version N is being released, what should i do?
 
 Create a new draft PR to restrict the previous version and merge it after version N is merged. e.g. [#24243 (comment)](https://github.com/ocaml/opam-repository/pull/24243#issuecomment-1671908948)
