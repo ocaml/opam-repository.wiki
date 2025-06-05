@@ -6,6 +6,34 @@
 
 # Meeting notes
 
+## **2025-06-05**
+
+- Present: Ivan, Jay, Chukwuma
+- Catchups
+- https://github.com/ocurrent/opam-repo-ci/issues/441
+  - Walking thru some debugging steps
+  - Possible sources of error?
+    - opam update?
+    - curl update
+    - infrastructure updates?
+  - This is only failing during the --with-test command
+  - opam 2.0, 2.1, 2.3 are working ok
+    - dev is the one that is failing
+  - We discussed the release cadence of https://images.ci.ocaml.org/
+  - Action items:
+    - Shon: to revisit opam release history and see where the breaking change
+      may have come from
+- Reviewing https://github.com/ocaml/opam-repository/pull/27958
+  - Shon: How to handle lower bounds (digression, b/c this is actually about
+    adding *upper* bounds)
+  - Raphael: Critical to not over extend. Lower/upper bounds are largly the
+    responsibility of the package author/maintainer. But we can help as we are
+    available.
+- Ivan:
+  - Next steps on contributing to opam-repo-ci?
+  - We agreed it would be the linting check for URLs
+
+
 ## **2025-05-29**
 
 * present: Marcello, Ivan, Manas, Shubham, Mike, Chukwuma
