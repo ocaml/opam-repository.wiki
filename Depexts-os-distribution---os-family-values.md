@@ -46,7 +46,9 @@ Native Windows     | win32  | msys2[^2]       | windows   | Depexts + Unix tools
 Native Windows     | win32  | cygwinports     | windows   | Legacy "OCaml for Windows" (opam 2.0.10 only)
 Cygwin             | cygwin | cygwin          | windows    | Cygwin's own opam distribution
 
-Creating `conf-` packages for windows, when using `pkg-config`, needs to be done with quite some care: see e.g. https://github.com/ocaml/opam-repository/pull/27553/files
+Creating `conf-` packages for windows needs to be done with quite some care. Quoting https://github.com/ocaml/opam-repository/pull/27996#issuecomment-2948565171:
+
+> Opam 2.2's native Windows support together with https://github.com/ocaml/opam-repository/pull/25442's new layout offer support for both MinGW and MSys2 - with an example conf-package port in https://github.com/ocaml/opam-repository/pull/26072. We've been trying to follow this example in a string of PRs to further improve Windows support: https://github.com/ocaml/opam-repository/pull/26146, https://github.com/ocaml/opam-repository/pull/26798, https://github.com/ocaml/opam-repository/pull/26811, https://github.com/ocaml/opam-repository/pull/26812, https://github.com/ocaml/opam-repository/pull/26815, https://github.com/ocaml/opam-repository/pull/26819, https://github.com/ocaml/opam-repository/pull/27553, https://github.com/ocaml/opam-repository/pull/27846, https://github.com/ocaml/opam-repository/pull/27917
 
 [^1]: "Native" here refers to programs able to run outside of Cygwin/MSYS2, principally from the Command Prompt or Windows PowerShell.
 [^2]: At the moment, this is "tier 2" from opam's perspective - Cygwin is the primary supported mechanism for 2.2.0, but we're paying a lot of attention to MSYS2 partly because that's what Diskuv uses _now_ and also because we expect we'll likely switch to recommending it across the board in future.
