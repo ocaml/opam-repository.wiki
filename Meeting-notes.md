@@ -8,7 +8,7 @@
 
 ## **2025-06-05**
 
-- Present: Ivan, Jay, Chukwuma
+- Present: Ivan, Jay, Chukwuma, Raphael, Andre
 - Catchups
 - https://github.com/ocurrent/opam-repo-ci/issues/441
   - Walking thru some debugging steps
