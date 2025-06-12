@@ -27,3 +27,5 @@ If the original tarballs are available, we first ask the maintainers to replace 
 When this is not possible or they are reluctant, we upload them to the [opam-source-archives](https://github.com/ocaml/opam-source-archives) repository and update the opam files to point at the new location.
 
 Note that if none of the known repositories have the archive you are looking for, the last resort could be [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam). However note that the checksum will not be the same as with the original archive and thus should not be trusted at face value.
+
+There is a (rough and preliminary) script for automating source repair at https://github.com/mseri/get_missing .
