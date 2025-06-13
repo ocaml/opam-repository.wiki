@@ -1,3 +1,5 @@
+We build and test the package using the oldest possible versions of its dependencies, as determined by the opam solver, and limited by the explicit constraints in the opam file. This ensures that packages are declaring their actual bounds, and prevents users from installing package sets that can't work together.
+
 ## Testing lower bounds locally
 
 The best we know how to do properly at the moment without taking too much time is to do it step by step (same as our CI does currently).
