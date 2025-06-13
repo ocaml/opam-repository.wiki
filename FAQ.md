@@ -1,12 +1,6 @@
 ## How do i test lower-bounds locally?
 
-Using opam >= 2.2:
-```
-opam install --solver=builtin-0install "--criteria=+count[version-lag,solution]" .
-```
-in a fresh local switch at the root of the project you want to test.
-
-You may also want to incorporate this into your CI, as shown in [modern-ocaml](https://github.com/Khady/modern-ocaml/blob/main/.github/workflows/build-test.yml#L41) example project.
+See https://github.com/ocaml/opam-repository/wiki/Lower-bound-check---DYI
 
 ## A package (subtly) breaks in version < N and version N is being released, what should i do?
 
