@@ -6,6 +6,42 @@
 
 # Meeting notes
 
+## **2025-06-12**
+
+- Present: Ivan, Jay, Raphael, Marcello, Chukwuma
+- Triage access for Jay and Ivan
+  - Congrats on getting it!
+  - Need to update the governance doc
+- Addressing https://github.com/ocaml/opam-repository/pull/27958
+  - Marcello explains how to use =opam admin add-constraint --packages=mirage-kv-mem "alcotest<1.9.0"=
+- Moving wiki into repo
+  - Want to make it easier for people to update the wiki and build out the docs
+  - Raphael and Marcello: OK to move the Wiki
+  - Make sure that a link is kept to the docs for all wiki pages
+  - https://til.simonwillison.net/github/migrate-github-wiki
+- Explain and reject why we don't want to mark things as unavialable for this reason
+  - https://github.com/ocaml/opam-repository/pull/27772
+  - https://github.com/ocaml/opam-repository/pull/27771
+- https://opam.ci.ocaml.org/github/ocaml/opam-repository/commit/fee7f3fbdd0250a19e35720bb55a202b18069834/variant/compilers,5.3,base.v0.17.3,revdeps,boltzgen.0.9
+  - 3 pkg versions of boltzgen started failing recently
+  - Due to failure in ocaml-compiler-libs at some version
+  - We need an opper bound on these packages, but don't know which
+  - Also seems to need upper bounds https://opam.ci.ocaml.org/github/ocaml/opam-repository/commit/fee7f3fbdd0250a19e35720bb55a202b18069834/variant/compilers,5.3,base.v0.17.3,revdeps,ppxx.2.5.0
+  - An example of what needs to be done: https://github.com/ocaml/opam-repository/pull/28020
+- Good work for volunteers
+  - Addressing packages with bad checksums
+  - Tracking down cached sources, then trying to add those old sources
+- lower-bounds checks on ocaml alpha compiler versions
+  - In general, we don't need to fix lower-bounds checks when they are only
+    occurring on pre-release versions of the compiler because:
+- Action items:
+  - [X] Shon: Open issue to migrate the wiki docs into the repo
+  - [X] Shon: Marcello explains how to `opam admin add-constraint --packages=mirage-kv-mem "alcotest<1.9.0"`
+  - [X] Shon: Will write up the bounds needed on ppxx and boltzgen into an
+    issue, and new volunteers can have a go at it
+  - [X] Shon: Reply to Marek's PRs marking some packages as unavailable due to
+    GCC incompat.
+
 ## **2025-06-05**
 
 - Present: Ivan, Jay, Chukwuma, Raphael, Andre
