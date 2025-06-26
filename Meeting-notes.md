@@ -6,6 +6,33 @@
 
 # Meeting notes
 
+## **2025-06-26**
+
+- present: Edgar, Chukwuma, Shon, Randy
+- Versions and dependencies:
+  - Java's [OSGI](https://en.wikipedia.org/wiki/OSGi), version constraints, semver, and relation to opam, and ocaml libraries, and modules
+- Archiving issues
+  - open issue on dune repo?
+    - But it is not entirely clear what we are asking of them.
+    - Perhaps the fix here is just for those who depend on these older versions to make the changes that they have?
+  - Adding archive to lower-bounds tests
+    - Because we are no longer-testing that
+    - Consistency of repo is still consistency of the whole thing including the archive
+    - Change to https://github.com/ocurrent/opam-repo-ci/blob/12810c8cc0b9a02e7b22f660387b76c6e70aa685/opam-ci-check/lib/opam_build.ml#L17-L23
+    - PR to fix: https://github.com/ocurrent/opam-repo-ci/pull/444
+  - Shon: Concerns with the broader implications of the archiving effort -- have we overlooked key complications and dynamics?
+    - Marcello: possibly, but things are generally going pretty smoothly, and better than expected
+  - Followups:
+    - [ ] Document a checklist of locations to announces
+    - [ ] Improve the output of archive reports
+    - [ ] Open an issue to have opam be aware of archiving changes
+      - Deprication warnings on packages elibigle for archiving?
+      - Showing maintenance intent of packages
+    - [x] Instructions on how to have a stable repo configuration if you need a strictly monotonic opam configuration
+- Infrastructure changes
+  - Releases of the opam index should only be ~30 mins now (down from 2hrs): https://github.com/ocaml/infrastructure/issues/176
+
+
 ## **2025-06-12**
 
 - Present: Ivan, Jay, Raphael, Marcello, Chukwuma
