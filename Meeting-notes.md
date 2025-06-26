@@ -8,7 +8,7 @@
 
 ## **2025-06-26**
 
-- present: Edgar, Chukwuma, Shon, Randy
+- present: Edgar, Chukwuma, Shon, Randy, mseri
 - Versions and dependencies:
   - Java's [OSGI](https://en.wikipedia.org/wiki/OSGi), version constraints, semver, and relation to opam, and ocaml libraries, and modules
 - Archiving issues
