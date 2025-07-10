@@ -6,6 +6,20 @@
 
 # Meeting notes
 
+## **2025-07-10**
+
+Courtesy of @chukwuma
+
+**Attendees:** :  Marcello, Jay, Chukwuma
+
+**Topics Discussed:**
+- PR #28140 merged 🎉
+- opam 2.0 cyclic error clarified as legacy sanity check
+- https://github.com/ocaml/opam-repository/pull/28156
+- https://github.com/ocaml/opam-repository/pull/27694
+
+This is what I could recall that we worked on today, during the session.
+
 ## **2025-06-26**
 
 - present: Edgar, Chukwuma, Shon, Randy, mseri
