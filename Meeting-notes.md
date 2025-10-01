@@ -6,6 +6,42 @@
 
 # Meeting notes
 
+## **2025-09-11**
+
+- present: Shon, Chukwuma, Raphael, Jan
+- Jan: Mark, Anil, and David working experimenting with better caching and build
+  graphs
+  - This would solve the dependency noise results in a more principled way
+- Shon: What about getting Semgrep running on opam?
+  - re: npm mess
+  - Rapheal: would be cool to have an =opam semgrep= plugin that ran semgrep on
+    opam sources
+    - Could it be an outreachy project?
+- Shon: Also a custom opam-repo review UI would be helpful, and could be an
+  outreachy project.
+
+## **2025-09-04**
+
+- present: Shon, Chukwuma, Raphael, Jan
+- Moving meeting time?
+  - Thursday won't work for Marcello any more
+  - Could we move the meeting to Tuesday?
+  - Tuesday at 16:00CET could work!
+- How can we remove noise in revdeps?
+  - How to deal with noisy revdeps from dune?
+    - Dune release Eng's are currently keeping a diff of previous revdeps results
+    - The previous results are recorded here: https://github.com/ocaml/dune/wiki/Reverse-dependencies-CI-logs
+  - Noise from building the revdeps of failing revdeps?
+    - ideally, we should be able to build the revdeps based on a topological sort, that would allow us to save unnecessarily building (and )
+    - grouping error results based on the failing dependencies
+- Let's get Jan maintainer perms!
+  - Thanks for joining us, Jan!
+- Jan: For improving Windows support
+  - It would be helpful to get Windows testing into the opam-repi-ci: https://github.com/ocurrent/opam-repo-ci/pull/392
+  - Shon: to follow up with Mark to see if he has bandwidth to move this forward
+- Triaging
+
+
 ## **2025-07-10**
 
 Courtesy of @chukwuma
