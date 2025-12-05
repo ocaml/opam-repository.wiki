@@ -33,7 +33,7 @@ Package names to populate depexts can be looked up in various websites, like htt
 
 **Windows is a bit more complicated**. Quoting from https://github.com/ocaml/opam-repository/pull/25484#issuecomment-1999943746:
 
-The Cygwin part becomes very confusion here, as it's both an OS in its own right but also an os-distribution for native Windows.
+The Cygwin part becomes very confusing here, as it's both an OS in its own right but also an os-distribution for native Windows.
 
 - `os-family` is `windows` for _both_ native Windows and Cygwin (i.e. `Sys.win32 || Sys.cygwin` ⇒ `os-family` = `windows`)
 - `os` is `win32` for a native Windows build of opam (which includes OCaml for Windows).
