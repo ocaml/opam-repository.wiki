@@ -3,23 +3,23 @@
 
 e.g.
 
-Distribution | os-distribution | os-family
--------------|-----------------|----------
-Archlinux    | arch            | arch
-Alpine       | alpine          | alpine
-Ubuntu       | ubuntu          | debian
-Debian       | debian          | debian
-Fedora       | fedora          | fedora
-CentOS       | centos          | rhel
-Oraclelinux  | ol              | fedora
-OpenSUSE(leap)     | opensuse-leap   | suse
-OpenSUSE(tumbleweed)     | opensuse-tumbleweed   | opensuse
-Gentoo       | gentoo          | gentoo
-Homebrew     | homebrew        | homebrew
-Macports     | macports        | macports
-FreeBSD      | freebsd         | bsd
-OpenBSD      | openbsd         | bsd
-NetBSD       | netbsd          | bsd
+Distribution | os      | os-distribution | os-family
+-------------|---------|-----------------|----------
+Archlinux    | linux   | arch            | arch
+Alpine       | linux   | alpine          | alpine
+Ubuntu       | linux   | ubuntu          | debian
+Debian       | linux   | debian          | debian
+Fedora       | linux   | fedora          | fedora
+CentOS       | linux   | centos          | rhel
+Oraclelinux  | linux   | ol              | fedora
+OpenSUSE(leap)       | linux | opensuse-leap   | suse
+OpenSUSE(tumbleweed) | linux | opensuse-tumbleweed   | opensuse
+Gentoo       | linux   | gentoo          | gentoo
+Homebrew     | macos   | homebrew        | homebrew
+Macports     | macos   | macports        | macports
+FreeBSD      | freebsd | freebsd         | bsd
+OpenBSD      | openbsd | openbsd         | bsd
+NetBSD       | netbsd  | netbsd          | bsd
 
 For linux distributions it is generally better to use the `os-family` value whenever possible to make distributions derived of those ones work out of the box (e.g. PopOS for Ubuntu and Manjaro for Archlinux).
 
