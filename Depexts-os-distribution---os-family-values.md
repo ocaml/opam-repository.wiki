@@ -11,6 +11,7 @@ Ubuntu       | linux   | ubuntu          | debian
 Debian       | linux   | debian          | debian
 Fedora       | linux   | fedora          | fedora
 CentOS       | linux   | centos          | rhel
+Rocky        | linux   | rocky           | rhel
 Oraclelinux  | linux   | ol              | fedora
 OpenSUSE(leap)       | linux | opensuse-leap   | suse
 OpenSUSE(tumbleweed) | linux | opensuse-tumbleweed   | opensuse
