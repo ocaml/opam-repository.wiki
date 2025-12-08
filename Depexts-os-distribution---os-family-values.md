@@ -15,6 +15,7 @@ Oraclelinux  | linux   | ol              | fedora
 OpenSUSE(leap)       | linux | opensuse-leap   | suse
 OpenSUSE(tumbleweed) | linux | opensuse-tumbleweed   | opensuse
 Gentoo       | linux   | gentoo          | gentoo
+NixOS        | linux   | nixos           | nixos
 Homebrew     | macos   | homebrew        | homebrew
 Macports     | macos   | macports        | macports
 FreeBSD      | freebsd | freebsd         | bsd
