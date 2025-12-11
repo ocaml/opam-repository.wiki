@@ -46,7 +46,7 @@
   - clarify intended use of archive
   - Add some tips and tricks on how to deal with workarounds in case you want to use stuff from the archive
 - [ ] Shon
-  - FAQ entry for what to do if repo is 
+  - FAQ entry for what to do if package one cares about is archived
 
 
 ## **2025-09-11**
