@@ -23,3 +23,18 @@ When this is not possible or they are reluctant, we upload them to the [opam-sou
 Note that if none of the known repositories have the archive you are looking for, the last resort could be [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/search/?q=opam.ocaml.org%2Fpackages&with_visit=true&with_content=true&visit_type=opam). However note that the checksum will not be the same as with the original archive and thus should not be trusted at face value.
 
 There is a (rough and preliminary) script for automating source repair at https://github.com/mseri/get_missing .
+
+
+## What if a package I depend has been [archived](https://github.com/ocaml/opam-repository/blob/master/governance/policies/archiving.md)?
+
+If your project is current and ongoing, it shouldn't depend on archived packages. If you need to resurrect an archived package, you have the following options:
+
+1. adopt maintenance of the package version, and make a PR for the archived project you depend on to be unarchived (i.e., moved back to the main repo)
+2. or convince the maintainer to put the effort into maintaining this specific version, and ask them to resurrect the package
+
+## How can I prevent a package version I depend on from being [archived](https://github.com/ocaml/opam-repository/blob/master/governance/policies/archiving.md)?
+
+There are two ways:
+
+1. Volunteer to maintain the package version.
+2. Publish any packages of yours that depend on the needed version to opam, and keep them maintained (we do not archive packages that are required for maintained packages to build correctly).
