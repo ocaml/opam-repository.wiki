@@ -6,6 +6,51 @@
 
 # Meeting notes
 
+## **2025-12-08**
+
+- Present: Shon, Raphael, Jan, Marcello
+- Issues with the upper bounds added when things are archived
+  - Shon: Perspective of an optimistic vs. pessimistic versioning
+     - Downside of "pessimistic" is that we will ensure fracturing the package support (dep hell)
+  - Raphael: Perspective is that archiving is to provide a source of archaeological work, so you can install stuff at a the exact version and constraint
+  - Shon: if that is the aim, can't we just use the opam-repo commit hash for the archival ends?
+  - Marcello: view that the aim is to ensure archived packages are easy to install
+  - Shon: reiterate point that putting upper bounds doesn't ensure they are easier, it trades possible breakage from incompatible versions for more difficult constraint problems. 
+  - What is the guiding purpose of the opam archive?
+  - re: dune pkg issue specificially
+    - shon: thinks that should be handled on the dune side, and is not a special concern for the opam archive
+- Should we keep older versions of dune even if out of archiving policy?
+  - Our current policy is creating CI breakage
+  - Should we keep older versions of dune?
+  - Shon: this is a tough and interesting question, points to the general problem that we are only validating that archiving doesn't break stuff in the opam repo, and not people who depend on the opam repo outside of this?
+  - Raphael: perhaps this is a feature, because it puts pressure on industrial users to pick up maintenance of packages that they depend on and/or publish their stuff to get it in the mix
+  - Jan: perhaps it will just take some iterations for industrial users to start checking announcement?
+  - Shon: could we automate the warning about pending  
+- Archiving policy
+  - Changing default from `(any)` to `(latest)`
+  - Shon: this was always the plan I think?
+  - Marcello: happy with this
+  - All agree
+- CI lint for maintenance-intent
+  - a gh-action to check for maintenance and intent and just post a warning comment if not present, noting that the default is "latest".
+- CI networking issue failures
+  - The same packages repeatedly (cmdliner, alt-ergo, )
+  - It is DNS failure, so we don't think this is a rate-limiting issues is
+- New calender timing
+  - Any full maintainers can update calendar
+  - Well followup on getting a stable calendar time async.
+  
+## Action items
+
+- Rapheal:
+  - clarify intended use of archive
+  - Add some tips and tricks on how to deal with workarounds in case you want to use stuff from the archive
+- Shon:
+  - Will update 
+- Shon
+  - FAQ entry for what to do if repo is 
+
+
 ## **2025-09-11**
 
 - present: Shon, Chukwuma, Raphael, Jan
