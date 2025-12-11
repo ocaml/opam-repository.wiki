@@ -40,7 +40,7 @@
   - Any full maintainers can update calendar
   - Well followup on getting a stable calendar time async.
   
-## Action items
+### Action items
 
 - Rapheal:
   - clarify intended use of archive
