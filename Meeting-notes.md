@@ -42,12 +42,10 @@
   
 ### Action items
 
-- Rapheal:
+- [ ] Rapheal:
   - clarify intended use of archive
   - Add some tips and tricks on how to deal with workarounds in case you want to use stuff from the archive
-- Shon:
-  - Will update 
-- Shon
+- [ ] Shon
   - FAQ entry for what to do if repo is 
 
 
