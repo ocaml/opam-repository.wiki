@@ -95,7 +95,7 @@ If you're noticing errors that look genuine but never noticed before on your own
 - your CI doesn't test the oldest versions for the dependencies (aka. lower-bounds) of your packages (check the [FAQ](https://github.com/ocaml/opam-repository/wiki/FAQ) to know how to check this locally)
 - your CI doesn't test building only one packages at a time. This is common for dune users who have several packages in one repository. The typical dune workflow is to use `dune build`. However testing `dune build -p` usually reveals issues in the assignment of dune rules (by default rules belong to every packages unless (package ...) is given). Typical error will occur in tests where a test will be ran in all packages but dependencies become cycles.
 - we're testing more platforms (freebsd, macos, s390x, …). If you do not have access to that platform or access to a service providing this platform, don't hesitate to ask the opam-repository maintainers for help.
-- we have a different opam setup: opam-repo-ci has the sandbox unable for both build and tests, which might not be the case in your own CI (e.g. if you’re using docker). Errors are typical here if you’re using the network (e.g. during the tests)
+- we have a different opam setup: opam-repo-ci has the sandbox enabled for both build and tests, which might not be the case in your own CI (e.g. if you’re using docker). Errors are typical here if you’re using the network (e.g. during the tests)
 
 If you have a feature request for the CI, feel free to open a ticket or a PR at [ocurrent/opam-repo-ci](https://github.com/ocurrent/opam-repo-ci/)
 
