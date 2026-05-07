@@ -38,3 +38,15 @@ There are two ways:
 
 1. Volunteer to maintain the package version.
 2. Publish any packages of yours that depend on the needed version to opam, and keep them maintained (we do not archive packages that are required for maintained packages to build correctly).
+
+## How to install old OCaml compilers (< 4.11) that are no longer maintained in the opam-repository?
+
+You must have `opam` installed. With the command
+```
+opam switch create 4.08.1 --repos default,archive=https://github.com/ocaml/ocaml-repository-archive.git
+```
+you create a fresh switch with OCaml 4.08.1 and the archive repository.
+
+Each archival run is tagged, and the archival of packages incompatible with ocaml >= 4.11 is no different: the corresponding tag is `2026-05-before-lower-bound-ocaml411`.
+
+Text adapted from the the corresponding [discuss post](https://discuss.ocaml.org/t/archival-ann-raising-the-ocaml-lower-bound-to-4-11-0-for-opam-repository/17965/14) by hannesm.
