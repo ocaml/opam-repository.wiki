@@ -43,7 +43,7 @@ There are two ways:
 
 You must have `opam` installed. With the command
 ```
-opam switch create 4.08.1 --repos default,archive=https://github.com/ocaml/ocaml-repository-archive.git
+opam switch create 4.08.1 --repos default,archive=https://github.com/ocaml/opam-repository-archive.git
 ```
 you create a fresh switch with OCaml 4.08.1 and the archive repository.
 
