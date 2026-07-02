@@ -47,7 +47,7 @@ Distribution       | os     | os-distribution | os-family | Notes
 Native[^1] Windows | win32  | cygwin          | windows   | Depexts + Unix tools provided by Cygwin
 Native Windows     | win32  | msys2[^2]       | windows   | Depexts + Unix tools provided by MSYS2
 Native Windows     | win32  | cygwinports     | windows   | Legacy "OCaml for Windows" (opam 2.0.10 only)
-Cygwin             | cygwin | cygwin          | windows    | Cygwin's own opam distribution
+Cygwin             | cygwin | cygwin          | windows    | opam compiled with the cygwin backend
 
 Creating `conf-` packages for windows needs to be done with quite some care. Quoting https://github.com/ocaml/opam-repository/pull/27996#issuecomment-2948565171:
 
