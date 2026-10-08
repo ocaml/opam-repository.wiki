@@ -20,7 +20,7 @@ An up to date list of our build matrix is available in [Platforms Tested on the 
 
 ##### OCaml compilers
 
-We check that the package can be installed will all "recent" OCaml compilers consistent with its package dependency constraints, as defined by [Ocaml_version.recent](https://github.com/ocurrent/ocaml-version/blob/main/ocaml_version.ml#L248)
+We check that the package can be installed will all "recent" OCaml compilers consistent with its package dependency constraints, as defined by [Ocaml_version.recent](https://github.com/ocurrent/ocaml-version/blob/master/ocaml_version.ml#L258)
 
 ##### Operating systems
 
