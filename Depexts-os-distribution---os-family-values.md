@@ -6,6 +6,7 @@ e.g.
 Distribution | os      | os-distribution | os-family
 -------------|---------|-----------------|----------
 Archlinux    | linux   | arch            | arch
+Manjaro      | linux   | manjaro         | arch
 Alpine       | linux   | alpine          | alpine
 Debian       | linux   | debian          | debian
 Ubuntu       | linux   | ubuntu          | debian
