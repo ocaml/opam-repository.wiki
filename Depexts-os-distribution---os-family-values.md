@@ -12,9 +12,9 @@ Debian       | linux   | debian          | debian
 Ubuntu       | linux   | ubuntu          | debian
 Mint         | linux   | linuxmint       | ubuntu
 Fedora       | linux   | fedora          | fedora
+Oraclelinux  | linux   | ol              | fedora
 CentOS       | linux   | centos          | rhel
 Rocky        | linux   | rocky           | rhel
-Oraclelinux  | linux   | ol              | fedora
 OpenSUSE(leap)       | linux | opensuse-leap   | suse
 OpenSUSE(tumbleweed) | linux | opensuse-tumbleweed   | opensuse
 Gentoo       | linux   | gentoo          | gentoo
